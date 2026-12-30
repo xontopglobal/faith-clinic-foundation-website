@@ -4,8 +4,8 @@ import { ArrowRight, BookOpen, GraduationCap, MapPin, UsersRound, HeartHandshake
 import PageHero from "../components/PageHero";
 
 const outcomes = [
-  ["500+", "Pupils empowered", "Reported project-wide reach"],
-  ["195", "Pupils itemised at two schools", "95 at Amadugba · 100 at Ofeme"],
+  ["500", "Pupils empowered", "Total across both schools"],
+  ["300", "Pupils supported at Amadugba", "Imo State"],
   ["2", "Public primary schools", "Across two states"],
   ["2", "Rural communities reached", "Imo and Abia"]
 ];
@@ -56,11 +56,11 @@ export default function EducationProjectReport() {
         <div className="report-location-grid">
           <article className="report-location-card">
             <img src="/work/amandugba/amandugba-4.jpg" alt="Children and community members at Amadugba Community Primary School" loading="lazy"/>
-            <div><span className="eyebrow">IMO STATE</span><h3>Amadugba Community Primary School</h3><p><MapPin size={16}/> Isu Local Government Area, Imo State</p><strong>95 pupils supported</strong></div>
+            <div><span className="eyebrow">IMO STATE</span><h3>Amadugba Community Primary School</h3><p><MapPin size={16}/> Isu Local Government Area, Imo State</p><strong>300 pupils supported</strong></div>
           </article>
           <article className="report-location-card">
             <img src="/work/ofeme/ofeme-3.jpg" alt="Pupils receiving educational support at Ofeme Community Primary School" loading="lazy"/>
-            <div><span className="eyebrow">ABIA STATE</span><h3>Umuezeama Ude-Alaike Ofeme Community Primary School</h3><p><MapPin size={16}/> Umuahia North Local Government Area, Abia State</p><strong>100 pupils supported</strong></div>
+            <div><span className="eyebrow">ABIA STATE</span><h3>Umuezeama Ude-Alaike Ofeme Community Primary School</h3><p><MapPin size={16}/> Umuahia North Local Government Area, Abia State</p><strong>200 pupils supported</strong></div>
           </article>
         </div>
       </div>
