@@ -24,7 +24,7 @@ export default function Donate() {
           <p>Every contribution helps us advance education, scholarships, school support, community development and free healthcare programmes.</p>
 
           <div className="donation-links">
-            <a className="btn btn-primary full" href="https://business.quickteller.com/link/pay/FaithClyHpM1" target="_blank" rel="noreferrer">Donate Securely via Quickteller</a>
+            <a className="btn btn-primary full" href="https://pay.squadco.com/5WAEJD" target="_blank" rel="noreferrer">Donate Securely via Quickteller</a>
           </div>
 
           <div className="bank-details">
