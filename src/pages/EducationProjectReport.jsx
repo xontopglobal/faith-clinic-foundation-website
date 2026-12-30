@@ -6,7 +6,7 @@ import PageHero from "../components/PageHero";
 const outcomes = [
   ["500", "Pupils empowered", "Total across both schools"],
   ["300", "Pupils supported at Amadugba", "Imo State"],
-  ["2", "Public primary schools", "Across two states"],
+  ["200", "Pupils supported at Ofeme", "Abia State"],
   ["2", "Rural communities reached", "Imo and Abia"]
 ];
 
@@ -46,7 +46,7 @@ export default function EducationProjectReport() {
         <div className="report-stat-grid">
           {outcomes.map(([number,label,detail])=><article className="report-stat" key={label}><strong>{number}</strong><span>{label}</span><small>{detail}</small></article>)}
         </div>
-        <p className="report-data-note"><strong>Data clarification:</strong> The report records 500 pupils empowered as the overall project reach. It separately itemises 95 pupils at Amadugba Community Primary School and 100 pupils at Umuezeama Ude-Alaike Ofeme Community Primary School (195 pupils across these two named school entries). The source document does not provide a school-by-school breakdown for the remaining 305 pupils; therefore, 500 is presented as the Foundation-reported project-wide total, while 195 is clearly identified as the sum of the two itemised school records. The figures are not added together.</p>
+        <p className="report-data-note"><strong>Beneficiary breakdown:</strong> The Foundation reports a total of 500 pupils empowered through the 2024–2025 education empowerment project: 300 pupils at Amadugba Community Primary School in Imo State and 200 pupils at Umuezeama Ude-Alaike Ofeme Community Primary School in Abia State. The two school-level figures add up to the overall project total of 500 pupils.</p>
       </div>
     </section>
 
