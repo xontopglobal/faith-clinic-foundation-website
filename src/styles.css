@@ -208,3 +208,51 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
  .faith-partners-promise{padding:15px;gap:11px}
  .faith-partners-button{width:100%;justify-content:center}
 }
+
+/* 2024–2025 education empowerment project report */
+.report-intro-grid{display:grid;grid-template-columns:1fr .9fr;gap:54px;align-items:center}
+.report-photo{margin:0;background:#fff;border-radius:15px;overflow:hidden;box-shadow:var(--shadow)}
+.report-photo img{width:100%;height:390px;object-fit:cover}
+.report-photo figcaption{padding:12px 15px;color:#68768a;font-size:12px}
+.report-stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:28px 0}
+.report-stat{padding:25px 20px;border:1px solid #e0e7ef;border-radius:14px;background:#fff;display:flex;flex-direction:column;gap:5px;box-shadow:0 8px 24px rgba(18,42,78,.045)}
+.report-stat strong{font:800 38px/1.1 Manrope;color:#12356b}
+.report-stat span{font-weight:800;color:#26364d;font-size:14px}
+.report-stat small{font-size:12px;color:#738095}
+.report-data-note{padding:16px 18px;background:#fff9e8;border:1px solid #f0dfaa;border-left:4px solid #d8ad36;border-radius:9px;font-size:13px;color:#5b5137}
+.report-location-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.report-location-card{overflow:hidden;border:1px solid var(--line);border-radius:15px;background:#fff;box-shadow:var(--shadow)}
+.report-location-card>img{width:100%;height:270px;object-fit:cover}
+.report-location-card>div{padding:23px}
+.report-location-card .eyebrow{color:#a17d19}
+.report-location-card h3{margin:8px 0}
+.report-location-card p{display:flex;align-items:flex-start;gap:7px;font-size:13px}
+.report-location-card p svg{flex:0 0 16px;margin-top:3px;color:#24518b}
+.report-location-card>div>strong{display:inline-block;margin-top:5px;color:#12356b;font-size:14px}
+.report-activity-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.report-activity{padding:26px;border-radius:14px;border:1px solid var(--line);background:#fff;box-shadow:0 8px 24px rgba(18,42,78,.045)}
+.report-activity>span{display:grid;place-items:center;width:48px;height:48px;border-radius:13px;background:#fff4d3;color:#12356b}
+.report-activity h3{margin:17px 0 8px;color:#12356b}
+.report-activity p{font-size:14px;margin:0}
+.report-story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:center}
+.report-photo-tall img{height:480px}
+.report-list{padding-left:20px;color:#526176;display:grid;gap:8px;font-size:14px}
+.report-cta{padding:65px 0;background:linear-gradient(115deg,#071b43,#123b75);color:#fff}
+.report-cta>.container{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.report-cta h2{max-width:660px;color:#fff;margin:10px 0}
+.report-cta p{color:#dce6f4;margin:0}
+@media(max-width:850px){
+ .report-intro-grid,.report-story-grid{grid-template-columns:1fr;gap:28px}
+ .report-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .report-activity-grid{grid-template-columns:1fr}
+ .report-cta>.container{display:grid}
+}
+@media(max-width:600px){
+ .report-stat{padding:20px 15px}
+ .report-stat strong{font-size:32px}
+ .report-stat span{font-size:13px}
+ .report-location-grid{grid-template-columns:1fr}
+ .report-location-card>img{height:230px}
+ .report-photo img,.report-photo-tall img{height:280px}
+ .report-cta{padding:52px 0}
+}
