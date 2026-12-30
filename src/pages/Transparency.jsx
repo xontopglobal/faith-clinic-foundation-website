@@ -5,7 +5,7 @@ import PageHero from "../components/PageHero";
 const QUICKTELLER = "https://pay.squadco.com/LGGMCM";
 
 const commitments = [
-  [FileText, "Open Reporting", "Annual impact and activity reports, financial statements and expenditure summaries, programme evaluations, donor updates, project progress reports, and organisational development plans."],
+  [FileText, "Open Reporting", "We aim to publish approved programme summaries, project updates and financial information as records are prepared and cleared for public release."],
   [Landmark, "Strong Governance", "Board of Trustees oversight, leadership accountability, internal policies, financial procedures, programme monitoring and staff and volunteer accountability."],
   [SearchCheck, "Monitoring & Learning", "Regular monitoring and evaluation help us measure effectiveness, assess community impact, identify gaps and improve future programme planning."],
   [ShieldCheck, "Safeguarding", "Child protection, respect for human dignity, safe volunteer engagement, ethical community interactions and prevention of abuse and exploitation remain priorities."],
@@ -45,7 +45,7 @@ export default function Transparency() {
             <p>That means being open about our operations, responsible in our financial management, and honest about both our achievements and the challenges we encounter.</p>
           </div>
           <div className="card">
-            <h3>Reports and updates</h3>
+            <h3>Information shared with supporters</h3>
             <ul className="story-list">
               <li>Annual impact and activity reports</li>
               <li>Financial statements and expenditure summaries</li>
