@@ -25,7 +25,7 @@ export default function DataDeletion() {
         <p>You can also remove FaithLearn AI from your Facebook account by opening Facebook Settings &amp; Privacy → Settings → Apps and Websites, selecting FaithLearn AI and choosing Remove.</p>
 
         <h2>Need help?</h2>
-        <p>Faith Clinic Foundation International<br />
+        <p>Faith Clinic Foundation<br />
         200 Aba Owerri Road, Aba, Abia State, Nigeria<br />
         Email: <a href="mailto:faithcfoundation@gmail.com">faithcfoundation@gmail.com</a></p>
       </div>
