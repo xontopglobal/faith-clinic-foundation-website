@@ -10,7 +10,7 @@ export default function Gallery() {
     <PageHero eyebrow="OUR IMPACT" title="Stories from the field." text="A visual look at educational empowerment, community activities and the people behind the mission." />
     <section className="section">
       <div className="container">
-        <div className="filters">{categories.map(c => <button key={c} className={filter===c?"filter active":"filter"} onClick={() => setFilter(c)}>{c}</button>)}</div>
+        <div className="filters">{categories.map(c => <button key={c} className={filter===c?"filter active":"filter"} onClick={() => setFilter(c)} aria-pressed={filter===c}>{c}</button>)}</div>
         <div className="gallery-grid">
           {items.map((item) => <figure className="gallery-item" key={item.src}>
             <img src={item.src} alt={item.title} loading="lazy" />
