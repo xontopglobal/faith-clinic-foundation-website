@@ -7,7 +7,7 @@ export default function Programs() {
     <PageHero
       eyebrow="OUR PROGRAMS"
       title="Practical support. Sustainable opportunity."
-      text="Our programmes respond to education, health, livelihood, inclusion and community-development needs."
+      text="Our programmes focus on education, community health and community development, alongside empowerment and inclusion."
       background="/backgrounds/education-bg.jpg"
     />
     <section className="section">
@@ -29,7 +29,7 @@ export default function Programs() {
           </div>
         </div>
         <p className="section-intro">
-          Your generosity helps Faith Clinic Foundation International reach children,
+          Your generosity helps Faith Clinic Foundation reach children,
           families and communities with practical support. Choose an area below to make
           your contribution.
         </p>
