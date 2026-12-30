@@ -17,12 +17,6 @@ export default function Navbar() {
   ];
   return (
     <>
-      <div className="topbar">
-        <div className="container topbar-inner">
-          <span>Faith Clinic Foundation</span>
-          <span className="topbar-right">Serving communities in Nigeria <i/> <a href="mailto:faithcfoundation@gmail.com">faithcfoundation@gmail.com</a></span>
-        </div>
-      </div>
       <header className="navbar">
         <div className="container nav-inner">
           <Link to="/" className="brand" onClick={close} aria-label="Faith Clinic Foundation home">
