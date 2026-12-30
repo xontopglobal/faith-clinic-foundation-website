@@ -417,3 +417,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
 .impact-article-copy .impact-story-closing{font-weight:700;color:#12356b;font-size:18px}
 .impact-article-copy .hero-actions{margin-top:26px;flex-wrap:wrap}
 @media(max-width:760px){.impact-teaser{grid-template-columns:1fr;gap:24px}.impact-teaser>img{max-height:none}.impact-article-copy p{font-size:15px;line-height:1.85}.impact-page-hero{padding:44px 0}}
+
+/* Amadugba long-term education project and impact-page heading contrast */
+.impact-page-hero h1{color:#fff!important}
+.amadugba-project-section{background:#f4f6fa}
+.amadugba-project{grid-template-columns:minmax(0,1fr);max-width:920px}
+.amadugba-project .impact-teaser-copy{max-width:850px}
+.amadugba-project .impact-teaser-copy h2{color:var(--blue)}
+.amadugba-project .impact-story-subtitle{font-weight:700;color:#a27400}
+.amadugba-project .impact-teaser-copy>p:not(.impact-story-subtitle){max-width:800px}
+.impact-article-copy h2{font-size:clamp(25px,3vw,32px);margin:38px 0 14px;color:var(--blue)}
+@media(max-width:760px){.amadugba-project{grid-template-columns:1fr}.amadugba-project .impact-teaser-copy h2{font-size:clamp(30px,8vw,40px)}}
