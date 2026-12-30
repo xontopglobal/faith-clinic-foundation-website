@@ -31,7 +31,7 @@ export default function Navbar() {
             {links.map(([to,label]) => (
               <NavLink key={to} to={to} end={to === "/"} onClick={close} className={({isActive}) => isActive ? "active" : ""}>{label}</NavLink>
             ))}
-            <Link className="nav-donate" to="/donate" onClick={close}><HeartHandshake size={17}/> Donate</Link>
+            <a className="nav-donate" href="https://pay.squadco.com/WGTYM8" target="_blank" rel="noopener noreferrer" onClick={close}><HeartHandshake size={17}/> Donate</a>
           </nav>
         </div>
       </header>
