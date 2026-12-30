@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BookOpen, GraduationCap, MapPin, UsersRound, HeartHandshake, PackageCheck } from "lucide-react";
+import { ArrowRight, Download, BookOpen, GraduationCap, MapPin, UsersRound, HeartHandshake, PackageCheck } from "lucide-react";
 import PageHero from "../components/PageHero";
 
 const outcomes = [
@@ -24,6 +24,13 @@ export default function EducationProjectReport() {
       text="Transforming rural communities through education. A record of Faith Clinic Foundation's school outreach, learning support and community engagement in Imo and Abia States."
       background="/work/amandugba/amandugba-4.jpg"
     />
+
+    <section className="section report-download-strip">
+      <div className="container report-download-inner">
+        <div><span className="eyebrow">OFFICIAL PROJECT REPORT</span><h2>Keep a copy of our 2024–2025 education impact report.</h2><p>Download or save a PDF copy for your records and sharing with partners.</p></div>
+        <button className="btn btn-primary" type="button" onClick={() => window.print()}><Download size={17}/> Download report (PDF)</button>
+      </div>
+    </section>
 
     <section className="section report-intro">
       <div className="container report-intro-grid">
