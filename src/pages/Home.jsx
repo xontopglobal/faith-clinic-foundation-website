@@ -1,4 +1,4 @@
-import React, { useRef } from "react";
+import React, { useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronLeft, ChevronRight, BookOpen, HeartPulse, UsersRound, HandHeart, GraduationCap, Stethoscope } from "lucide-react";
 import FaithPartnersCircle from "../components/FaithPartnersCircle";
@@ -9,6 +9,14 @@ const pillars = [
   { icon: UsersRound, title: "Stronger communities", text: "Working with local people to respond to needs and build lasting community solutions." },
   { icon: HandHeart, title: "Empowerment & inclusion", text: "Skills, entrepreneurship and inclusive opportunities for women, youth and people with disabilities." }
 ];
+const scholarshipSlides = [
+  { image: "/gallery/education-empowerment-banner.jpg", title: "Providing school essentials", caption: "Helping children begin the school journey with confidence." },
+  { image: "/gallery/educational-empowerment-1.jpg", title: "Learning together", caption: "Supporting pupils and teachers in the classroom." },
+  { image: "/gallery/education-empowerment-team.jpg", title: "Community partnership", caption: "Working with families and local leaders to strengthen education." },
+  { image: "/gallery/educational-empowerment-2.jpg", title: "Education in action", caption: "Creating practical opportunities for children to learn and grow." },
+  { image: "/gallery/fcf-school-outreach-1.jpg", title: "Back-to-school support", caption: "Equipping pupils with the materials they need for school." },
+  { image: "/gallery/back-to-school-1.jpg", title: "A brighter school year", caption: "Every child deserves the tools and encouragement to thrive." }
+];
 const stories = [
   { image: "/gallery/education-outreach.jpg", title: "Equipping children for school", tag: "EDUCATION", text: "Schoolbags and learning essentials help children approach each school day with confidence." },
   { image: "/gallery/community-outreach-aug-2026.jpg", title: "Working with local communities", tag: "COMMUNITY DEVELOPMENT", text: "We work alongside families, educators and community leaders to identify needs and support progress." },
@@ -17,6 +25,8 @@ const stories = [
 
 export default function Home() {
   const storyTrack = useRef(null);
+  const [activeScholarshipSlide, setActiveScholarshipSlide] = useState(0);
+  const moveScholarshipSlide = (direction) => setActiveScholarshipSlide((current) => (current + direction + scholarshipSlides.length) % scholarshipSlides.length);
   const slideStories = (direction) => storyTrack.current?.scrollBy({ left: direction * Math.max(320, storyTrack.current.clientWidth * 0.78), behavior: "smooth" });
   return <>
     <section className="hero hero-home">
@@ -48,10 +58,22 @@ export default function Home() {
           <h2>Support our scholarship program</h2>
           <p>Help children from underserved communities stay in school with scholarships, school materials and the support they need to build a brighter future.</p>
         </div>
-        <div className="scholarship-home-gallery">
-          <figure><img src="/gallery/education-empowerment-banner.jpg" alt="Faith Clinic Foundation supporting children with schoolbags and learning materials" loading="lazy"/><figcaption>Giving children the tools to learn</figcaption></figure>
-          <figure><img src="/gallery/educational-empowerment-1.jpg" alt="Pupils taking part in a classroom learning programme" loading="lazy"/><figcaption>Keeping children engaged in learning</figcaption></figure>
-          <figure><img src="/gallery/education-empowerment-team.jpg" alt="Faith Clinic Foundation team with community members at an educational empowerment outreach" loading="lazy"/><figcaption>Working together for education</figcaption></figure>
+        <div className="scholarship-slider" aria-label="Scholarship and education programme photographs">
+          <div className="scholarship-slider-stage">
+            <button className="scholarship-slider-arrow scholarship-slider-prev" type="button" onClick={() => moveScholarshipSlide(-1)} aria-label="Previous photograph"><ChevronLeft size={24}/></button>
+            <figure className="scholarship-slider-feature" key={scholarshipSlides[activeScholarshipSlide].image}>
+              <img src={scholarshipSlides[activeScholarshipSlide].image} alt={scholarshipSlides[activeScholarshipSlide].title} loading="lazy"/>
+              <figcaption><span>{scholarshipSlides[activeScholarshipSlide].title}</span><small>{scholarshipSlides[activeScholarshipSlide].caption}</small></figcaption>
+            </figure>
+            <button className="scholarship-slider-arrow scholarship-slider-next" type="button" onClick={() => moveScholarshipSlide(1)} aria-label="Next photograph"><ChevronRight size={24}/></button>
+          </div>
+          <div className="scholarship-slider-thumbs" aria-label="Choose a photograph">
+            {scholarshipSlides.map((slide,index)=><button className={index===activeScholarshipSlide?"scholarship-thumb is-active":"scholarship-thumb"} type="button" key={slide.image} onClick={()=>setActiveScholarshipSlide(index)} aria-label={`Show photograph ${index+1}: ${slide.title}`} aria-pressed={index===activeScholarshipSlide}>
+              <img src={slide.image} alt="" loading="lazy"/>
+              <span>{String(index+1).padStart(2,"0")}</span>
+            </button>)}
+          </div>
+          <p className="scholarship-slider-hint">Select a photograph to bring it into view.</p>
         </div>
         <div className="scholarship-home-actions">
           <a className="btn btn-primary" href="https://pay.squadco.com/WGTYM8" target="_blank" rel="noopener noreferrer">Support our scholarship program <ArrowRight size={17}/></a>
