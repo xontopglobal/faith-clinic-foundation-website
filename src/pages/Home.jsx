@@ -22,8 +22,9 @@ export default function Home() {
     <section className="hero hero-home">
       <div className="container hero-content">
         <span className="eyebrow light hero-kicker">FAITH CLINIC FOUNDATION</span>
-        <h1>Every child deserves a chance. <em>Every community deserves hope.</em></h1>
-        <p>Together, we bring education, healthcare and hope to underserved communities.</p>
+        <h1>Help A Child! <em>Build A Dream</em></h1>
+        <p className="hero-subtitle">Restoring Hope, Empowering Communities, Changing Lives</p>
+        <p>Faith Clinic Foundation is a registered nonprofit organization dedicated to supporting vulnerable children, families, and communities through education, healthcare, skill acquisition, and humanitarian assistance. Together, we can create lasting change and ensure that no child is left behind because of poverty.</p>
         <div className="hero-actions">
           <Link className="btn btn-primary" to="/donate">Support our mission <ArrowRight size={18}/></Link>
           <Link className="btn btn-outline-light" to="/our-work">Explore our impact</Link>
