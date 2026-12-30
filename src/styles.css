@@ -373,3 +373,27 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
   .hero-home .hero-content>p:not(.hero-subtitle){font-size:15px;line-height:1.65}
   .hero-home .hero-actions{margin-top:22px}
 }
+
+
+/* Homepage impact story: authentic field photo and readable editorial copy. */
+.impact-story-section{background:#f5f7fb;border-top:1px solid #e5ebf3;border-bottom:1px solid #e5ebf3}
+.impact-story-heading{max-width:820px;margin:0 auto 34px;text-align:center}
+.impact-story-heading h2{margin:10px 0 8px}
+.impact-story-subtitle{font:700 clamp(19px,2.2vw,25px)/1.35 Manrope,Arial,sans-serif;color:#9b7411;margin:0}
+.impact-story-layout{display:grid;grid-template-columns:minmax(280px,.85fr) minmax(0,1.15fr);gap:42px;align-items:start}
+.impact-story-photo{margin:0;position:sticky;top:110px}
+.impact-story-photo img{width:100%;height:auto;max-height:760px;object-fit:cover;object-position:center;border-radius:16px;box-shadow:0 16px 42px rgba(9,34,75,.13)}
+.impact-story-photo figcaption{font-size:12px;color:#64748b;margin-top:11px}
+.impact-story-copy p{font-size:15px;line-height:1.85;color:#4b5b70;margin:0 0 18px}
+.impact-story-copy .impact-story-closing{font:700 17px/1.7 Manrope,Arial,sans-serif;color:#12356b}
+.impact-story-copy .btn{margin-top:8px}
+@media(max-width:850px){
+ .impact-story-layout{grid-template-columns:1fr;gap:26px}
+ .impact-story-photo{position:static;max-width:620px;margin:0 auto;width:100%}
+ .impact-story-photo img{max-height:none}
+}
+@media(max-width:600px){
+ .impact-story-heading{text-align:left;margin-bottom:24px}
+ .impact-story-copy p{font-size:14px;line-height:1.8}
+ .impact-story-photo img{border-radius:12px}
+}
