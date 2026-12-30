@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen, HeartHandshake, UsersRound, HandHeart } from "lucide-react";
 import PageHero from "../components/PageHero";
 
-const QUICKTELLER = "https://business.quickteller.com/link/pay/FaithClyHpM1";
+const QUICKTELLER = "https://pay.squadco.com/LGGMCM";
 
 export default function Story() {
   return <>
@@ -11,7 +11,7 @@ export default function Story() {
       eyebrow="THE STORY BEHIND FCF"
       title="From a difficult beginning to a mission of hope."
       text="The story of Faith Clinic Foundation is rooted in lived experience, perseverance, compassion and a commitment to helping vulnerable people access opportunity."
-      background="/backgrounds/home-child-bg-clean.jpg"
+      background="/gallery/education-empowerment-group.jpg"
     />
 
     <section className="section">
