@@ -184,9 +184,7 @@ export default function OurWork() {
         <h2>Help us reach more schools and communities.</h2>
         <p>Your support can help us continue educational empowerment, scholarship support, healthcare outreach and community development.</p>
         <div className="work-donation-actions">
-          <Link className="btn btn-primary" to="/donate">View donation options <ArrowRight size={17}/></Link>
-          <a className="btn btn-outline-dark" href="https://business.quickteller.com/link/pay/FaithClyHpM1" target="_blank" rel="noopener noreferrer">Donate with Quickteller <ArrowRight size={17}/></a>
-          <a className="btn btn-outline-dark" href="https://pay.squadco.com/5WAEJD" target="_blank" rel="noopener noreferrer">Donate with SquadCo <ArrowRight size={17}/></a>
+          <Link className="btn btn-primary" to="/donate">Support our cause <ArrowRight size={17}/></Link>
           <Link className="btn btn-outline-dark" to="/get-involved">Get Involved</Link>
         </div>
       </div>
