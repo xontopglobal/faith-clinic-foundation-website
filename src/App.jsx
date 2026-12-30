@@ -17,6 +17,7 @@ import OurWork from "./pages/OurWork";
 import Story from "./pages/Story";
 import Transparency from "./pages/Transparency";
 import EducationProjectReport from "./pages/EducationProjectReport";
+import ImpactStory from "./pages/ImpactStory";
 
 export default function App() {
   return (
@@ -34,6 +35,7 @@ export default function App() {
           <Route path="/what-we-do" element={<WhatWeDo />} />
           <Route path="/our-work" element={<OurWork />} />
           <Route path="/education-project-report" element={<EducationProjectReport />} />
+          <Route path="/impact-story" element={<ImpactStory />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/get-involved" element={<GetInvolved />} />
           <Route path="/donate" element={<Donate />} />
