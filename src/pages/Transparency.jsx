@@ -47,12 +47,11 @@ export default function Transparency() {
           <div className="card">
             <h3>Information shared with supporters</h3>
             <ul className="story-list">
-              <li>Annual impact and activity reports</li>
-              <li>Financial statements and expenditure summaries</li>
-              <li>Programme evaluations and outreach assessments</li>
-              <li>Donor and partnership updates</li>
-              <li>Community project progress reports</li>
-              <li>Organisational strategies and future development plans</li>
+              <li>Approved programme and outreach summaries</li>
+              <li>Project updates and photographs, where consent allows</li>
+              <li>Financial information approved for public release</li>
+              <li>Donor and partnership communications</li>
+              <li>Governance and organisational updates</li>
             </ul>
           </div>
         </div>
