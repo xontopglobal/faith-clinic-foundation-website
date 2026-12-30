@@ -7,7 +7,7 @@ export default function DataDeletion() {
       eyebrow="DATA DELETION"
       title="Request deletion of your FaithLearn AI data."
       text="You can request deletion of personal information associated with your FaithLearn AI account."
-      background="/backgrounds/work-community-bg.jpg"
+      background="/gallery/education-empowerment-team.jpg"
     />
 
     <section className="section">
