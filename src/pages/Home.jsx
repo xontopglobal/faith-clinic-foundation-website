@@ -30,7 +30,7 @@ export default function Home() {
           <Link className="btn btn-outline-light" to="/impact-story">Read our impact story</Link>
         </div>
       </div>
-      <div className="hero-photo"><img src="/gallery/back-to-school-1.jpg" alt="Faith Clinic Foundation supporting a student with a school backpack" fetchPriority="high" /></div>
+      <div className="hero-photo"><img src="/gallery/fcf-school-outreach-1.jpg" alt="Faith Clinic Foundation school outreach presenting a backpack to a pupil" fetchPriority="high" /></div>
     </section>
 
     <section className="welcome-band">
@@ -43,7 +43,6 @@ export default function Home() {
 
     <section className="section impact-teaser-section">
       <div className="container impact-teaser">
-        <img src="/gallery/back-to-school-1.jpg" alt="A child receiving a school backpack during a Faith Clinic Foundation education outreach" loading="lazy"/>
         <div className="impact-teaser-copy">
           <span className="eyebrow">OUR IMPACT</span>
           <h2>The Impacts and Success Story</h2>
