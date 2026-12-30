@@ -1,6 +1,6 @@
 import React from "react";
 import PageHero from "../components/PageHero";
-import { Mail, MapPin, MessageCircle } from "lucide-react";
+import { Mail, MapPin, MessageCircle, ArrowUpRight } from "lucide-react";
 
 export default function Contact() {
   return <>
@@ -9,7 +9,7 @@ export default function Contact() {
       <div className="container contact-grid">
         <div className="contact-card"><MapPin/><h3>Our Address</h3><p>200 Aba Owerri Road<br/>Aba, Abia State, Nigeria</p></div>
         <div className="contact-card"><Mail/><h3>Email</h3><p><a href="mailto:admin@faithcfoundation.com">admin@faithcfoundation.com</a><br/><a href="mailto:faithcfoundation@gmail.com">faithcfoundation@gmail.com</a></p></div>
-        <div className="contact-card"><MessageCircle/><h3>Start a Conversation</h3><p>Send us an email with your enquiry, partnership idea or volunteer interest.</p></div>
+        <div className="contact-card"><MessageCircle/><h3>Start a Conversation</h3><p>Send us an email with your enquiry, partnership idea or volunteer interest.</p><a className="text-link" href="https://wa.me/2348115459455?text=Hello%20Faith%20Clinic%20Foundation" target="_blank" rel="noreferrer">Message on WhatsApp <ArrowUpRight size={16}/></a></div>
       </div>
     </section>
 
@@ -29,12 +29,12 @@ export default function Contact() {
     <section className="section soft">
       <div className="container narrow">
         <h2>Send an enquiry</h2>
-        <form className="form" action="mailto:admin@faithcfoundation.com" method="post" encType="text/plain">
+        <form className="form" onSubmit={(event) => { event.preventDefault(); const data = new FormData(event.currentTarget); const body = Array.from(data.entries()).map(([key, value]) => `${key}: ${value}`).join("\\n"); window.location.href = `mailto:admin@faithcfoundation.com?subject=${encodeURIComponent(data.get("subject") || "Website enquiry")}&body=${encodeURIComponent(body)}`; }}>
           <label>Name<input name="name" required /></label>
           <label>Email<input type="email" name="email" required /></label>
           <label>Subject<input name="subject" required /></label>
           <label>Message<textarea name="message" rows="6" required></textarea></label>
-          <button className="btn btn-primary" type="submit">Send Email</button>
+          <p className="form-note">This opens your email app with your message prepared. Review and send it from your email account.</p><button className="btn btn-primary" type="submit">Continue to email <ArrowUpRight size={16}/></button>
         </form>
       </div>
     </section>
