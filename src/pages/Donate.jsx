@@ -1,5 +1,6 @@
 import React from "react";
 import PageHero from "../components/PageHero";
+import FaithPartnersCircle from "../components/FaithPartnersCircle";
 import { Heart, School, Users, Stethoscope, Accessibility, ArrowUpRight, ShieldCheck } from "lucide-react";
 
 const givingOptions = [
@@ -13,6 +14,7 @@ const givingOptions = [
 export default function Donate() {
   return <>
     <PageHero eyebrow="GIVE WITH PURPOSE" title="Your generosity can open doors." text="Every contribution helps Faith Clinic Foundation support children, families and communities through practical programmes and opportunities." background="/gallery/education-empowerment-group.jpg"/>
+    <FaithPartnersCircle />
     <section className="section donation-intro">
       <div className="container donate-layout">
         <div>
