@@ -4,7 +4,7 @@ import FaithPartnersCircle from "../components/FaithPartnersCircle";
 import { Heart, School, Users, Stethoscope, Accessibility, ArrowUpRight, ShieldCheck } from "lucide-react";
 
 const givingOptions = [
-  { icon: Heart, title: "General Donation", text: "Contribute to the Foundation's priority programmes and community support activities.", href: "https://pay.squadco.com/LGGMCM", label: "Give to the Foundation" },
+  { icon: Heart, title: "General Donation", text: "Contribute to the Foundation's priority programmes and community support activities.", href: "https://pay.squadco.com/WGTYM8", label: "Give to the Foundation" },
   { icon: School, title: "Education Empowerment", text: "Help provide school materials, backpacks, uniforms and educational support for children.", href: "https://pay.squadco.com/5WAEJD", label: "Support education" },
   { icon: Users, title: "Community Development", text: "Support practical initiatives that strengthen families and underserved communities.", href: "https://pay.squadco.com/3SW9NE", label: "Support communities" },
   { icon: Stethoscope, title: "Healthcare Support", text: "Help extend community health awareness, screening and essential care initiatives.", href: "https://pay.squadco.com/JLZQ63", label: "Support healthcare" },
@@ -34,6 +34,10 @@ export default function Donate() {
           <h2>Choose where to make an impact.</h2>
           <p>Select a giving option below to continue to the secure payment page.</p>
           <div className="donation-links">
+            <article className="donation-option quickteller-option">
+              <span className="donation-option-icon"><Heart size={21}/></span>
+              <div><strong>Donate with Quickteller</strong><p>Continue to the Foundation's Quickteller payment page.</p><a href="https://business.quickteller.com/link/pay/FaithClyHpM1" target="_blank" rel="noopener noreferrer">Donate via Quickteller <ArrowUpRight size={15}/></a></div>
+            </article>
             {givingOptions.map(({icon:Icon,title,text,href,label}) => <article className="donation-option" key={title}>
               <span className="donation-option-icon"><Icon size={21}/></span>
               <div><strong>{title}</strong><p>{text}</p><a href={href} target="_blank" rel="noopener noreferrer">{label} <ArrowUpRight size={15}/></a></div>
