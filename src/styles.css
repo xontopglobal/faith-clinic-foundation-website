@@ -456,3 +456,29 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
 @media(max-width:600px){
   .hero-home .hero-photo-grid{height:360px;padding:10px;gap:7px}
 }
+
+
+/* Homepage scholarship campaign */
+.scholarship-home-section{background:#fff}
+.scholarship-home-heading{max-width:780px;text-align:center;margin:0 auto 30px}
+.scholarship-home-heading h2{margin:10px 0 12px;color:var(--blue);font-size:clamp(30px,4vw,44px)}
+.scholarship-home-heading p{color:#596579;line-height:1.8;margin:0 auto;max-width:680px}
+.scholarship-home-gallery{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px;align-items:stretch}
+.scholarship-home-gallery figure{margin:0;min-width:0;background:#f5f7fb;border-radius:14px;overflow:hidden;box-shadow:0 12px 30px rgba(9,34,75,.1)}
+.scholarship-home-gallery img{display:block;width:100%;height:280px;object-fit:cover}
+.scholarship-home-gallery figcaption{padding:13px 15px;font-weight:700;color:#17345d;font-size:14px}
+.scholarship-home-actions{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-top:28px}
+@media(max-width:760px){
+ .scholarship-home-gallery{grid-template-columns:1fr 1fr;gap:11px}
+ .scholarship-home-gallery figure:first-child{grid-column:1/-1}
+ .scholarship-home-gallery img{height:210px}
+ .scholarship-home-gallery figure:first-child img{height:250px}
+ .scholarship-home-heading{text-align:left}
+ .scholarship-home-actions{justify-content:flex-start}
+}
+@media(max-width:460px){
+ .scholarship-home-gallery{grid-template-columns:1fr}
+ .scholarship-home-gallery figure:first-child{grid-column:auto}
+ .scholarship-home-gallery img,.scholarship-home-gallery figure:first-child img{height:220px}
+ .scholarship-home-actions .btn{width:100%;justify-content:center}
+}
