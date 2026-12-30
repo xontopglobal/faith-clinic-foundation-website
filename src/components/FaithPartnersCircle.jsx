@@ -27,7 +27,6 @@ export default function FaithPartnersCircle() {
             <a className="btn btn-primary faith-partners-button" href="https://pay.squadco.com/link/W76KPN" target="_blank" rel="noopener noreferrer">
               Become a Faith Partner <ArrowUpRight size={18}/>
             </a>
-            <small className="faith-partners-note">You will continue to the Foundation's Squad payment page to complete your support.</small>
           </div>
         </article>
       </div>
