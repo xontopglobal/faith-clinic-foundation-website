@@ -17,6 +17,7 @@ export default function Navbar() {
   ];
   return (
     <>
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <header className="navbar">
         <div className="container nav-inner">
           <Link to="/" className="brand" onClick={close} aria-label="Faith Clinic Foundation home">
