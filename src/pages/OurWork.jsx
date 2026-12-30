@@ -23,7 +23,7 @@ export default function OurWork() {
       eyebrow="OUR WORK"
       title="From community conversations to practical action."
       text="Our work is built around partnership, service and practical support. Here is a featured example from our educational empowerment outreach at Amandugba Community Primary School."
-      background="/backgrounds/work-community-bg.jpg"
+      background="/work/amandugba/amandugba-1.jpg"
     />
 
     <section className="section">
