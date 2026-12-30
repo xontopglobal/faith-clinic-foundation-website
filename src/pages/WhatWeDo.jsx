@@ -26,8 +26,8 @@ const areas = [
   },
   {
     icon: <HeartPulse size={25} />,
-    title: "Free Healthcare Programs",
-    text: "We support community health outreach and free healthcare initiatives designed to improve access to basic health information, services and support."
+    title: "Community Healthcare Outreach",
+    text: "We support community health awareness and outreach, and work to connect people with basic health information and appropriate support."
   },
   {
     icon: <BriefcaseBusiness size={25} />,
