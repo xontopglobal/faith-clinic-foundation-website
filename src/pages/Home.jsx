@@ -20,7 +20,6 @@ export default function Home() {
   const slideStories = (direction) => storyTrack.current?.scrollBy({ left: direction * Math.max(320, storyTrack.current.clientWidth * 0.78), behavior: "smooth" });
   return <>
     <section className="hero hero-home">
-      <div className="hero-shade" />
       <div className="container hero-content">
         <span className="eyebrow light hero-kicker">FAITH CLINIC FOUNDATION</span>
         <h1>Every child deserves a chance. <em>Every community deserves hope.</em></h1>
@@ -30,6 +29,7 @@ export default function Home() {
           <Link className="btn btn-outline-light" to="/our-work">Explore our impact</Link>
         </div>
       </div>
+      <div className="hero-photo"><img src="/gallery/back-to-school-1.jpg" alt="Faith Clinic Foundation supporting a student with a school backpack" fetchPriority="high" /></div>
     </section>
 
     <section className="welcome-band">
