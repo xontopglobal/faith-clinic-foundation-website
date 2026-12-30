@@ -13,10 +13,6 @@ export default function BecheveProject() {
     </section>
     <section className="section">
       <div className="container impact-article">
-        <figure className="impact-article-photo">
-          <img src="/gallery/becheve-project.jpg" alt="Children connected to the Becheve girl-child protection initiative" />
-          <figcaption>Every girl deserves safety, dignity, education and the opportunity to shape her own future.</figcaption>
-        </figure>
         <article className="impact-article-copy">
           <p>In rural communities of Cross River State, Nigeria, a deeply rooted practice known as Becheve has been described as a system in which families burdened by poverty or debt give their daughters in marriage as a form of repayment. Girls may be very young and are placed in unions they have not freely chosen.</p>
           <p>What may be presented as tradition can expose girls to exploitation and take away their opportunity to learn, grow and make decisions about their own lives. The money-woman tradition in Obanliku, Cross River State, is part of the concern highlighted by this initiative.</p>
