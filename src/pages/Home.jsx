@@ -10,9 +10,9 @@ const pillars = [
   { icon: HandHeart, title: "Empowerment & inclusion", text: "Skills, entrepreneurship and inclusive opportunities for women, youth and people with disabilities." }
 ];
 const stories = [
-  { image: "/gallery/education-empowerment-group.jpg", title: "Equipping children for school", tag: "EDUCATION", text: "Schoolbags and learning essentials help children approach each school day with confidence." },
-  { image: "/gallery/education-empowerment-team.jpg", title: "Working with local communities", tag: "COMMUNITY DEVELOPMENT", text: "We work alongside families, educators and community leaders to identify needs and support progress." },
-  { image: "/work/inclusion/disability-inclusion-outreach.jpg", title: "Dignity, access and inclusion", tag: "INCLUSION", text: "We believe every person deserves the opportunity to participate and thrive." }
+  { image: "/gallery/education-outreach.jpg", title: "Equipping children for school", tag: "EDUCATION", text: "Schoolbags and learning essentials help children approach each school day with confidence." },
+  { image: "/gallery/community-outreach-aug-2026.jpg", title: "Working with local communities", tag: "COMMUNITY DEVELOPMENT", text: "We work alongside families, educators and community leaders to identify needs and support progress." },
+  { image: "/gallery/student-award-1.jpg", title: "Celebrating learners", tag: "INCLUSION", text: "We believe every person deserves the opportunity to participate and thrive." }
 ];
 
 export default function Home() {
@@ -30,7 +30,7 @@ export default function Home() {
           <a className="btn btn-outline-light" href="https://pay.squadco.com/link/3SW9NE" target="_blank" rel="noopener noreferrer">Support Amadugba project <ArrowRight size={18}/></a>
         </div>
       </div>
-      <div className="hero-photo"><img src="/gallery/fcf-school-outreach-1.jpg" alt="Faith Clinic Foundation school outreach presenting a backpack to a pupil" fetchPriority="high" /></div>
+      <div className="hero-photo hero-photo-grid" aria-label="Faith Clinic Foundation education outreach photographs"><img src="/gallery/fcf-school-outreach-1.jpg" alt="Faith Clinic Foundation presenting a schoolbag to a pupil" fetchPriority="high" /><img src="/gallery/back-to-school-1.jpg" alt="Children benefiting from the foundation back-to-school support" /><img src="/gallery/back-to-school-2.jpg" alt="School materials distributed during an education outreach" /><img src="/gallery/educational-empowerment-1.jpg" alt="Pupils participating in the educational empowerment project" /></div>
     </section>
 
     <section className="welcome-band">
@@ -65,7 +65,7 @@ export default function Home() {
 
     <section className="section story-section">
       <div className="container story-home-grid">
-        <div className="story-home-photo"><img src="/gallery/education-empowerment-group.jpg" alt="Children and community members participating in an education support programme" loading="lazy"/><div className="photo-tag"><span>EDUCATION SUPPORT</span><strong>Helping children move forward</strong></div></div>
+        <div className="story-home-photo"><img src="/gallery/educational-empowerment-2.jpg" alt="Faith Clinic Foundation educational empowerment outreach" loading="lazy"/><div className="photo-tag"><span>EDUCATION SUPPORT</span><strong>Helping children move forward</strong></div></div>
         <div className="story-home-copy"><span className="eyebrow">WHY WE EXIST</span><h2>Small acts of support can change the direction of a life.</h2><p className="lead">A schoolbag, a scholarship, access to care or a new skill can create possibilities that last for years.</p><p>Our work is rooted in compassion, partnership and the belief that communities thrive when people have access to the support and opportunities they need.</p><ul className="check-list"><li><BookOpen size={18}/> Helping children access education</li><li><Stethoscope size={18}/> Supporting healthier communities</li><li><UsersRound size={18}/> Strengthening families and local opportunity</li></ul><Link className="btn btn-dark" to="/about">Learn about our mission <ArrowRight size={17}/></Link></div>
       </div>
     </section>
