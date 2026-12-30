@@ -5,3 +5,27 @@
 @media(max-width:850px){.menu-btn{display:grid;place-items:center}.nav-links{position:absolute;top:100%;left:0;right:0;background:#fff;padding:15px 4%;display:none;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 16px 28px rgba(5,26,68,.13)}.nav-links.open{display:flex}.nav-links a:not(.nav-donate){padding:12px 0;border:0}.nav-donate{justify-content:center;margin-top:8px}.hero{min-height:620px}.hero-content{padding:80px 0}.story-home-grid,.programme-cta,.split,.donate-layout{grid-template-columns:1fr;gap:35px}.story-home-photo{height:400px}.gallery-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr 1fr}.cta-inner{display:grid}}
 @media(max-width:600px){.topbar-right{display:none}.nav-inner{min-height:70px}.brand-logo{width:44px;height:44px}.brand b{font-size:13px}.brand small{font-size:9px}.hero{min-height:610px}.hero h1{font-size:clamp(43px,11vw,59px)}.hero p{font-size:16px}.hero-trust{display:grid;gap:10px}.hero-side-note{left:4%;right:4%;text-align:left}.welcome-inner{grid-template-columns:1fr;gap:15px;padding:30px 0}.welcome-inner .text-link{grid-column:auto;justify-self:start}.section{padding:64px 0}.section-head{display:block}.section-head>p{margin-top:12px}.cards.four,.cards.three,.cards.two,.gallery-grid,.contact-grid{grid-template-columns:1fr}.story-home-photo{height:340px}.donate-box{padding:21px}.page-hero{padding:58px 0}.footer-donation-inner{display:grid;gap:15px}.footer-grid{grid-template-columns:1fr;gap:26px;padding:40px 0}.copyright-inner{display:grid;gap:7px}.cta{padding:60px 0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Refined brand header and gentle, accessible motion */
+.nav-inner{min-height:92px}
+.brand{gap:14px}
+.brand-logo{width:62px;height:62px;border-radius:12px}
+.brand b{font-size:17px;letter-spacing:.015em}
+.brand small{font-size:11px;letter-spacing:2.2px}
+.hero-content{animation:fcf-rise-in .8s cubic-bezier(.2,.7,.2,1) both}
+.hero-side-note{animation:fcf-rise-in 1s .18s both}
+.focus-card,.field-card{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.focus-card:hover,.field-card:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(13,39,83,.14);border-color:#cbd8eb}
+.field-image img{transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.field-card:hover .field-image img{transform:scale(1.055)}
+.field-carousel-shell{position:relative}
+.field-carousel-controls{display:flex;justify-content:flex-end;gap:10px;margin:-8px 0 18px}
+.field-carousel-controls button{width:42px;height:42px;border:1px solid #d7e0ed;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--blue);cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.field-carousel-controls button:hover{background:var(--blue);color:#fff;transform:translateY(-2px)}
+.field-carousel-track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:3px 2px 18px;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:#b8c8df transparent}
+.field-carousel-track:focus-visible{outline:3px solid rgba(11,45,112,.3);outline-offset:4px;border-radius:12px}
+.field-carousel-track .field-card{flex:0 0 calc((100% - 44px)/3);min-width:290px;scroll-snap-align:start}
+@keyframes fcf-rise-in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){.nav-inner{min-height:78px}.brand-logo{width:54px;height:54px}.field-carousel-track .field-card{flex-basis:min(78vw,360px)}}
+@media(max-width:600px){.nav-inner{min-height:72px}.brand-logo{width:48px;height:48px}.brand b{font-size:14px}.brand small{font-size:9px;letter-spacing:1.8px}.field-carousel-controls{margin:0 0 12px}.field-carousel-track .field-card{flex-basis:84vw;min-width:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-content,.hero-side-note{animation:none!important}.focus-card,.field-card,.field-image img,.field-carousel-controls button{transition:none!important}.field-carousel-track{scroll-behavior:auto}}
