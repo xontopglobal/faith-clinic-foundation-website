@@ -27,9 +27,8 @@ export default function Footer() {
 
           <a
             className="btn btn-primary"
-            href="https://pay.squadco.com/WGTYM8"
-            target="_blank"
-            rel="noreferrer"
+            href="/donate"
+            
           >
             Donate Now
           </a>
