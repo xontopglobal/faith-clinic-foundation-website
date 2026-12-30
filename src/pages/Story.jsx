@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen, HeartHandshake, UsersRound, HandHeart } from "lucide-react";
 import PageHero from "../components/PageHero";
 
-const QUICKTELLER = "https://pay.squadco.com/LGGMCM";
+const DONATION_URL = "https://pay.squadco.com/LGGMCM";
 
 export default function Story() {
   return <>
@@ -119,7 +119,7 @@ export default function Story() {
           <p>For the founder, every child supported represents a reminder of why the mission exists: no child should be denied the chance to learn simply because their family is poor, and no community should be left without hope because support is difficult to find.</p>
           <p>The Foundation's journey is not only about where it started. It is about the people, communities and partners who continue to shape where the mission can go next.</p>
           <div className="hero-actions">
-            <a className="btn btn-primary" href={QUICKTELLER} target="_blank" rel="noreferrer">Donate Now</a>
+            <a className="btn btn-primary" href={DONATION_URL} target="_blank" rel="noreferrer">Donate Now</a>
             <Link className="btn btn-outline-dark" to="/our-work">See Our Work <ArrowRight size={17}/></Link>
           </div>
         </div>
