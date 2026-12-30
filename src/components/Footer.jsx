@@ -27,7 +27,7 @@ export default function Footer() {
 
           <a
             className="btn btn-primary"
-            href="https://business.quickteller.com/link/pay/FaithClyHpM1"
+            href="https://pay.squadco.com/WGTYM8"
             target="_blank"
             rel="noreferrer"
           >
