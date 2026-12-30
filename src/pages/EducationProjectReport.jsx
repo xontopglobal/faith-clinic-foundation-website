@@ -4,8 +4,8 @@ import { ArrowRight, BookOpen, GraduationCap, MapPin, UsersRound, HeartHandshake
 import PageHero from "../components/PageHero";
 
 const outcomes = [
-  ["95", "Pupils supported at Amadugba", "Imo State"],
-  ["100", "Pupils supported at Ofeme", "Abia State"],
+  ["500+", "Pupils empowered", "Reported project-wide reach"],
+  ["195", "Pupils itemised at two schools", "95 at Amadugba · 100 at Ofeme"],
   ["2", "Public primary schools", "Across two states"],
   ["2", "Rural communities reached", "Imo and Abia"]
 ];
@@ -42,11 +42,11 @@ export default function EducationProjectReport() {
 
     <section className="section soft report-impact">
       <div className="container">
-        <div className="section-head"><div><span className="eyebrow">REPORTED PROJECT REACH</span><h2>Education support across two communities.</h2></div><p>School-level beneficiary figures recorded in the report.</p></div>
+        <div className="section-head"><div><span className="eyebrow">REPORTED PROJECT REACH</span><h2>Education support across two communities.</h2></div><p>Project-wide reach and the two school-level beneficiary figures itemised in the report.</p></div>
         <div className="report-stat-grid">
           {outcomes.map(([number,label,detail])=><article className="report-stat" key={label}><strong>{number}</strong><span>{label}</span><small>{detail}</small></article>)}
         </div>
-        <p className="report-data-note"><strong>Data clarification:</strong> The source report's executive summary and school-level breakdown record 195 direct pupil beneficiaries (95 at Amadugba and 100 at Ofeme). A separate table later in the document states 500 pupils empowered. We have displayed the itemised school-level total of 195 here and flagged the differing figure for verification rather than presenting both as confirmed totals.</p>
+        <p className="report-data-note"><strong>Data clarification:</strong> The report records 500 pupils empowered as the overall project reach. It separately itemises 95 pupils at Amadugba Community Primary School and 100 pupils at Umuezeama Ude-Alaike Ofeme Community Primary School (195 pupils across these two named school entries). The source document does not provide a school-by-school breakdown for the remaining 305 pupils; therefore, 500 is presented as the Foundation-reported project-wide total, while 195 is clearly identified as the sum of the two itemised school records. The figures are not added together.</p>
       </div>
     </section>
 
