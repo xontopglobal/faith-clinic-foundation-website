@@ -1,5 +1,5 @@
 import React from "react";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, Link } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
@@ -37,6 +37,7 @@ export default function App() {
           <Route path="/donate" element={<Donate />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/team" element={<Team />} />
+          <Route path="*" element={<section className="page-hero"><div className="container narrow"><span className="eyebrow">PAGE NOT FOUND</span><h1>We could not find that page.</h1><p>The link may have changed, or the page may no longer be available.</p><Link className="btn btn-primary" to="/">Return to the homepage</Link></div></section>} />
         </Routes>
       </main>
       <Footer />
