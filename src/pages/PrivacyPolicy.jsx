@@ -6,7 +6,7 @@ export default function PrivacyPolicy() {
     <PageHero
       eyebrow="PRIVACY POLICY"
       title="Your privacy matters to us."
-      text="This Privacy Policy explains how Faith Clinic Foundation International handles personal information when you use our websites, services and digital programmes, including FaithLearn AI."
+      text="This Privacy Policy explains how Faith Clinic Foundation handles personal information when you use our websites, services and digital programmes, including FaithLearn AI."
       background="/backgrounds/work-community-bg.jpg"
     />
 
@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
         <p><strong>Effective date:</strong> October 5, 2026</p>
 
         <h2>1. Who we are</h2>
-        <p>Faith Clinic Foundation International is a nonprofit organisation based in Aba, Abia State, Nigeria. We work in education, healthcare, empowerment, disability inclusion and community development.</p>
+        <p>Faith Clinic Foundation is a nonprofit organisation based in Aba, Abia State, Nigeria. We work in education, healthcare, empowerment, disability inclusion and community development.</p>
         <p>For privacy questions, contact <a href="mailto:faithcfoundation@gmail.com">faithcfoundation@gmail.com</a>.</p>
 
         <h2>2. Information we may collect</h2>
@@ -48,7 +48,7 @@ export default function PrivacyPolicy() {
         <p>We may update this Privacy Policy when our services, practices or legal requirements change. The updated version will be published on this page with a revised effective date.</p>
 
         <h2>11. Contact us</h2>
-        <p>Faith Clinic Foundation International<br />
+        <p>Faith Clinic Foundation<br />
         200 Aba Owerri Road, Aba, Abia State, Nigeria<br />
         Email: <a href="mailto:faithcfoundation@gmail.com">faithcfoundation@gmail.com</a></p>
       </div>
