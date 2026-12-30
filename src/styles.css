@@ -256,3 +256,36 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
  .report-photo img,.report-photo-tall img{height:280px}
  .report-cta{padding:52px 0}
 }
+
+
+/* Homepage hero: keep the real outreach photograph separate from all text. */
+.hero.hero-home{
+  min-height:0;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,0.92fr);
+  align-items:center;
+  gap:clamp(28px,5vw,68px);
+  padding:clamp(34px,5vw,64px) max(4%,calc((100vw - 1160px)/2));
+  background:#f7f9fc;
+  color:var(--ink);
+}
+.hero-home .hero-content{width:100%;max-width:640px;padding:20px 0;margin:0}
+.hero-home .hero-kicker{color:#a27400}
+.hero-home h1{font-size:clamp(38px,4.6vw,62px);color:var(--blue);margin:15px 0 18px;letter-spacing:-.05em}
+.hero-home h1 em{color:#c99c00}
+.hero-home p{font-size:clamp(16px,1.45vw,18px);color:#53627a;max-width:560px}
+.hero-home .hero-actions{margin-top:24px}
+.hero-home .btn-outline-light{border-color:var(--blue);color:var(--blue)}
+.hero-home .hero-photo{width:100%;max-width:540px;justify-self:end}
+.hero-home .hero-photo img{width:100%;height:auto;max-height:650px;object-fit:contain;object-position:center;border-radius:14px;box-shadow:0 18px 48px rgba(13,39,83,.14)}
+@media(max-width:850px){
+  .hero.hero-home{grid-template-columns:1fr;gap:25px;padding:32px 4% 38px}
+  .hero-home .hero-content{max-width:680px;padding:0}
+  .hero-home .hero-photo{max-width:680px;justify-self:center}
+  .hero-home .hero-photo img{max-height:none;width:100%;border-radius:12px}
+}
+@media(max-width:600px){
+  .hero.hero-home{gap:18px;padding:28px 4% 30px}
+  .hero-home h1{font-size:clamp(36px,10vw,49px)}
+  .hero-home p{font-size:15px}
+}
