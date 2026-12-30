@@ -29,7 +29,7 @@ export default function Contact() {
     <section className="section soft">
       <div className="container narrow">
         <h2>Send an enquiry</h2>
-        <form className="form" onSubmit={(event) => { event.preventDefault(); const data = new FormData(event.currentTarget); const body = Array.from(data.entries()).map(([key, value]) => `${key}: ${value}`).join("\\n"); window.location.href = `mailto:admin@faithcfoundation.com?subject=${encodeURIComponent(data.get("subject") || "Website enquiry")}&body=${encodeURIComponent(body)}`; }}>
+        <form className="form" onSubmit={(event) => { event.preventDefault(); const data = new FormData(event.currentTarget); const body = Array.from(data.entries()).map(([key, value]) => `${key}: ${value}`).join("\n"); window.location.href = `mailto:admin@faithcfoundation.com?subject=${encodeURIComponent(data.get("subject") || "Website enquiry")}&body=${encodeURIComponent(body)}`; }}>
           <label>Name<input name="name" required /></label>
           <label>Email<input type="email" name="email" required /></label>
           <label>Subject<input name="subject" required /></label>
