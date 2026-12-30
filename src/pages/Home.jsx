@@ -94,6 +94,18 @@ export default function Home() {
       </div>
     </section>
 
+    <section className="section sustainable-home-section">
+      <div className="container sustainable-home-card">
+        <div className="sustainable-home-photo"><img src="/gallery/fcf-school-outreach-2.jpg" alt="Faith Clinic Foundation supporting children during a school outreach" loading="lazy"/></div>
+        <div className="sustainable-home-copy">
+          <span className="eyebrow">OUR LONG-TERM COMMITMENT</span>
+          <h2><Link to="/sustainable-education">Building Sustainable Pathways to Education, Hope and Dignity</Link></h2>
+          <p>Discover how community involvement, strategic partnerships and accountability can help children stay in school and create lasting change.</p>
+          <Link className="text-link" to="/sustainable-education">Read the full story <ArrowRight size={17}/></Link>
+        </div>
+      </div>
+    </section>
+
     <section className="section focus-section">
       <div className="container">
         <div className="section-head"><div><span className="eyebrow">OUR CORE AREAS</span><h2>Four pillars. One community mission.</h2></div><p>We focus on practical, people-centred action that can make a lasting difference.</p></div>
