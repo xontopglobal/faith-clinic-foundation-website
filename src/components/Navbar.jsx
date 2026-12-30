@@ -25,7 +25,7 @@ export default function Navbar() {
             <NavLink key={to} to={to} end={to === "/"} onClick={close}
               className={({isActive}) => isActive ? "active" : ""}>{label}</NavLink>
           ))}
-          <a className="nav-donate" href="https://business.quickteller.com/link/pay/FaithClyHpM1" target="_blank" rel="noreferrer" onClick={close}>Donate</a>
+          <a className="nav-donate" href="https://pay.squadco.com/WGTYM8" target="_blank" rel="noreferrer" onClick={close}>Donate</a>
         </nav>
       </div>
     </header>
