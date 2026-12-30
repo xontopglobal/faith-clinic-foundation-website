@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="footer-donation">
         <div className="container footer-donation-inner">
           <div><span className="eyebrow light">MAKE A DIFFERENCE</span><h3>Help create opportunities that can change lives.</h3><p>Stand with children, women, young people and underserved communities.</p></div>
-          <Link className="btn btn-primary" to="/donate">Support the mission <ArrowUpRight size={17}/></Link>
+          <a className="btn btn-primary" href="https://pay.squadco.com/WGTYM8" target="_blank" rel="noopener noreferrer">Support the mission <ArrowUpRight size={17}/></a>
         </div>
       </div>
       <div className="container footer-grid">
