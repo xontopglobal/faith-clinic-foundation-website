@@ -289,3 +289,87 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
   .hero-home h1{font-size:clamp(36px,10vw,49px)}
   .hero-home p{font-size:15px}
 }
+
+
+/* Hero copy sits on its own solid-colour panel; the photo remains unobstructed. */
+.hero.hero-home{
+  background:#092b61;
+  color:#fff;
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  align-items:stretch;
+  gap:0;
+  min-height:0;
+  padding:0;
+}
+.hero-home .hero-content{
+  width:100%;
+  max-width:760px;
+  padding:clamp(42px,6vw,82px) clamp(28px,5vw,76px);
+  margin:0 0 0 auto;
+  align-self:center;
+}
+.hero-home .hero-kicker{color:#f4d56a}
+.hero-home h1{
+  color:#fff;
+  font-size:clamp(40px,5vw,66px);
+  line-height:1.08;
+  letter-spacing:-.045em;
+  margin:16px 0 22px;
+}
+.hero-home h1 em{display:block;color:#f4d56a;font-style:normal}
+.hero-home .hero-subtitle{
+  color:#fff;
+  font:700 clamp(20px,2.1vw,27px)/1.35 Manrope,Arial,sans-serif;
+  margin:0 0 20px;
+  max-width:620px;
+}
+.hero-home .hero-content>p:not(.hero-subtitle){
+  color:#e3ebf8;
+  font-size:clamp(15px,1.25vw,17px);
+  line-height:1.75;
+  max-width:640px;
+  margin:0;
+}
+.hero-home .hero-actions{margin-top:28px}
+.hero-home .btn-outline-light{border-color:#fff;color:#fff}
+.hero-home .hero-photo{
+  width:100%;
+  max-width:none;
+  min-height:100%;
+  align-self:stretch;
+  overflow:hidden;
+}
+.hero-home .hero-photo img{
+  width:100%;
+  height:100%;
+  min-height:560px;
+  max-height:760px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:0;
+  box-shadow:none;
+}
+@media(max-width:850px){
+  .hero.hero-home{grid-template-columns:1fr;gap:0;padding:0}
+  .hero-home .hero-content{
+    max-width:none;
+    padding:38px 5% 34px;
+    margin:0;
+  }
+  .hero-home .hero-photo{max-width:none;min-height:0}
+  .hero-home .hero-photo img{
+    width:100%;
+    height:auto;
+    min-height:0;
+    max-height:none;
+    object-fit:contain;
+    border-radius:0;
+  }
+}
+@media(max-width:600px){
+  .hero-home h1{font-size:clamp(39px,10.5vw,52px);margin:12px 0 18px}
+  .hero-home .hero-subtitle{font-size:20px;margin-bottom:15px}
+  .hero-home .hero-content>p:not(.hero-subtitle){font-size:15px;line-height:1.65}
+  .hero-home .hero-actions{margin-top:22px}
+}
