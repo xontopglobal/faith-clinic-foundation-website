@@ -15,7 +15,7 @@ export default function Footer() {
         <div className="footer-about">
           <Link to="/" className="brand footer-brand">
             <img className="brand-logo" src="/gallery/fcf-logo.jpg" alt="Faith Clinic Foundation logo"/>
-            <span><b>FAITH CLINIC</b><small>FOUNDATION INTERNATIONAL</small></span>
+            <span><b>FAITH CLINIC</b><small>FOUNDATION</small></span>
           </Link>
           <p>Serving communities through education, healthcare, empowerment, inclusion and practical community development.</p>
           <p className="footer-registration">Registered NGO · CAC/IT/No: 162293</p>
@@ -30,7 +30,7 @@ export default function Footer() {
         <div className="footer-links-col"><h4>Take Part</h4><Link to="/get-involved">Volunteer with us</Link><Link to="/get-involved">Become a partner</Link><Link to="/donate">Make a donation</Link><Link to="/transparency-governance">Transparency & Governance</Link><Link to="/privacy-policy">Privacy Policy</Link><Link to="/data-deletion">Data Deletion</Link></div>
         <div className="footer-contact"><h4>Contact</h4><p><MapPin size={16}/> 200 Aba Owerri Road, Aba, Abia State, Nigeria</p><p><Mail size={16}/> <a href="mailto:faithcfoundation@gmail.com">faithcfoundation@gmail.com</a></p><p><Mail size={16}/> <a href="mailto:admin@faithcfoundation.com">admin@faithcfoundation.com</a></p><p><Phone size={16}/> <a href="tel:+2348115459455">+234 811 545 9455</a></p></div>
       </div>
-      <div className="copyright"><div className="container copyright-inner"><span>© {new Date().getFullYear()} Faith Clinic Foundation International. All rights reserved.</span><span>Compassion in action. Opportunity for all.</span></div></div>
+      <div className="copyright"><div className="container copyright-inner"><span>© {new Date().getFullYear()} Faith Clinic Foundation. All rights reserved.</span><span>Compassion in action. Opportunity for all.</span></div></div>
     </footer>
   );
 }
