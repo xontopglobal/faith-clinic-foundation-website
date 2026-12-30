@@ -2,7 +2,7 @@ import React from "react";
 import { ShieldCheck, FileText, Landmark, SearchCheck, HeartHandshake, Leaf } from "lucide-react";
 import PageHero from "../components/PageHero";
 
-const QUICKTELLER = "https://pay.squadco.com/LGGMCM";
+const DONATION_URL = "https://pay.squadco.com/LGGMCM";
 
 const commitments = [
   [FileText, "Open Reporting", "We aim to publish approved programme summaries, project updates and financial information as records are prepared and cleared for public release."],
@@ -139,7 +139,7 @@ export default function Transparency() {
         <h2>Help strengthen programmes that serve communities.</h2>
         <p>We welcome responsible partnerships, volunteers and supporters who share our commitment to practical humanitarian service and community development.</p>
         <div className="hero-actions" style={{justifyContent:"center"}}>
-          <a className="btn btn-primary" href={QUICKTELLER} target="_blank" rel="noreferrer">Donate Now</a>
+          <a className="btn btn-primary" href={DONATION_URL} target="_blank" rel="noreferrer">Donate Now</a>
           <a className="btn btn-outline-dark" href="mailto:admin@faithcfoundation.com?subject=Governance%20and%20Partnership%20Enquiry">Contact the Foundation</a>
         </div>
       </div>
