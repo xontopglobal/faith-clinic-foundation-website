@@ -41,6 +41,25 @@ export default function Home() {
       </div>
     </section>
 
+    <section className="section scholarship-home-section">
+      <div className="container">
+        <div className="scholarship-home-heading">
+          <span className="eyebrow">EDUCATION · SCHOLARSHIPS · HOPE</span>
+          <h2>Support our scholarship program</h2>
+          <p>Help children from underserved communities stay in school with scholarships, school materials and the support they need to build a brighter future.</p>
+        </div>
+        <div className="scholarship-home-gallery">
+          <figure><img src="/gallery/education-empowerment-banner.jpg" alt="Faith Clinic Foundation supporting children with schoolbags and learning materials" loading="lazy"/><figcaption>Giving children the tools to learn</figcaption></figure>
+          <figure><img src="/gallery/educational-empowerment-1.jpg" alt="Pupils taking part in a classroom learning programme" loading="lazy"/><figcaption>Keeping children engaged in learning</figcaption></figure>
+          <figure><img src="/gallery/education-empowerment-team.jpg" alt="Faith Clinic Foundation team with community members at an educational empowerment outreach" loading="lazy"/><figcaption>Working together for education</figcaption></figure>
+        </div>
+        <div className="scholarship-home-actions">
+          <a className="btn btn-primary" href="https://pay.squadco.com/WGTYM8" target="_blank" rel="noopener noreferrer">Support our scholarship program <ArrowRight size={17}/></a>
+          <a className="btn btn-dark" href="https://pay.squadco.com/5WAEJD" target="_blank" rel="noopener noreferrer">Donate to education <ArrowRight size={17}/></a>
+        </div>
+      </div>
+    </section>
+
     <section className="section impact-teaser-section amadugba-project-section">
       <div className="container impact-teaser amadugba-project">
         <div className="impact-teaser-copy">
