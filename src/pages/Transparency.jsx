@@ -2,7 +2,7 @@ import React from "react";
 import { ShieldCheck, FileText, Landmark, SearchCheck, HeartHandshake, Leaf } from "lucide-react";
 import PageHero from "../components/PageHero";
 
-const QUICKTELLER = "https://business.quickteller.com/link/pay/FaithClyHpM1";
+const QUICKTELLER = "https://pay.squadco.com/LGGMCM";
 
 const commitments = [
   [FileText, "Open Reporting", "Annual impact and activity reports, financial statements and expenditure summaries, programme evaluations, donor updates, project progress reports, and organisational development plans."],
@@ -19,7 +19,7 @@ export default function Transparency() {
       eyebrow="TRANSPARENCY & GOVERNANCE"
       title="Building trust through accountability and responsible stewardship."
       text="Transparency and accountability guide how Faith Clinic Foundation manages resources, delivers programmes, protects people and works with donors, volunteers, partners and communities."
-      background="/backgrounds/work-community-bg.jpg"
+      background="/gallery/education-empowerment-team.jpg"
     />
 
     <section className="section">
