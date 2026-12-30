@@ -27,7 +27,7 @@ export default function Home() {
         <p>Faith Clinic Foundation is a registered nonprofit organization dedicated to supporting vulnerable children, families, and communities through education, healthcare, skill acquisition, and humanitarian assistance. Together, we can create lasting change and ensure that no child is left behind because of poverty.</p>
         <div className="hero-actions">
           <Link className="btn btn-primary" to="/donate">Support our mission <ArrowRight size={18}/></Link>
-          <Link className="btn btn-outline-light" to="/impact-story">Read our impact story</Link>
+          <a className="btn btn-outline-light" href="https://pay.squadco.com/link/3SW9NE" target="_blank" rel="noopener noreferrer">Support Amadugba project <ArrowRight size={18}/></a>
         </div>
       </div>
       <div className="hero-photo"><img src="/gallery/fcf-school-outreach-1.jpg" alt="Faith Clinic Foundation school outreach presenting a backpack to a pupil" fetchPriority="high" /></div>
@@ -41,14 +41,15 @@ export default function Home() {
       </div>
     </section>
 
-    <section className="section impact-teaser-section">
-      <div className="container impact-teaser">
+    <section className="section impact-teaser-section amadugba-project-section">
+      <div className="container impact-teaser amadugba-project">
         <div className="impact-teaser-copy">
-          <span className="eyebrow">OUR IMPACT</span>
-          <h2>The Impacts and Success Story</h2>
-          <p className="impact-story-subtitle">Transforming Lives Beyond the Classroom</p>
-          <p>Discover how education outreach, community engagement and practical support are helping children return to school and giving families renewed hope.</p>
-          <Link className="btn btn-primary" to="/impact-story">Read the full impact story <ArrowRight size={17}/></Link>
+          <span className="eyebrow">LONG-TERM EDUCATION PROJECT · AMADUGBA</span>
+          <h2>Help Keep Children Learning at Community Primary School, Amadugba</h2>
+          <p className="impact-story-subtitle">Sustaining education. Restoring hope. Building brighter futures.</p>
+          <p>Faith Clinic Foundation is seeking partners and support to sustain educational empowerment in Amadugba. Continued help with school materials, sponsorship, mentorship and learning resources can improve attendance, reduce school dropout and give vulnerable pupils a safer, more supportive environment in which to learn.</p>
+          <p>Every contribution helps keep a child in school and creates opportunities that can benefit the whole community for years to come.</p>
+          <a className="btn btn-primary" href="https://pay.squadco.com/link/3SW9NE" target="_blank" rel="noopener noreferrer">Support the Amadugba project <ArrowRight size={17}/></a>
         </div>
       </div>
     </section>
