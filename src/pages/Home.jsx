@@ -1,6 +1,6 @@
 import React, { useRef } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, ChevronLeft, ChevronRight, BookOpen, HeartPulse, UsersRound, HandHeart, GraduationCap, ShieldCheck, Stethoscope } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, BookOpen, HeartPulse, UsersRound, HandHeart, GraduationCap, Stethoscope } from "lucide-react";
 import FaithPartnersCircle from "../components/FaithPartnersCircle";
 
 const pillars = [
@@ -24,14 +24,12 @@ export default function Home() {
       <div className="container hero-content">
         <span className="eyebrow light hero-kicker">FAITH CLINIC FOUNDATION</span>
         <h1>Every child deserves a chance. <em>Every community deserves hope.</em></h1>
-        <p>We work with underserved communities to expand access to education, improve community health and create opportunities for people to build a better future.</p>
+        <p>Together, we bring education, healthcare and hope to underserved communities.</p>
         <div className="hero-actions">
           <Link className="btn btn-primary" to="/donate">Support our mission <ArrowRight size={18}/></Link>
           <Link className="btn btn-outline-light" to="/our-work">Explore our impact</Link>
         </div>
-        <div className="hero-trust"><span><ShieldCheck size={17}/> Community-led action</span><span><HandHeart size={17}/> Compassion in practice</span></div>
       </div>
-      <div className="hero-side-note"><strong>Hope starts with action</strong><span>Education · Health · Community</span></div>
     </section>
 
     <section className="welcome-band">
