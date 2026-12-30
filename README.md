@@ -1,6 +1,6 @@
-# Faith Clinic Foundation International Website
+# Faith Clinic Foundation Website
 
-Updated React/Vite website for Faith Clinic Foundation International.
+Updated React/Vite website for Faith Clinic Foundation.
 
 ## Latest update
 - Added a professionally rewritten **Story Behind Faith Clinic Foundation** to the About page.
