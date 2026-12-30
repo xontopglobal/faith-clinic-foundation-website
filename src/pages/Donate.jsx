@@ -7,7 +7,7 @@ const givingOptions = [
   { icon: School, title: "Education Empowerment", text: "Help provide school materials, backpacks, uniforms and educational support for children.", href: "https://pay.squadco.com/5WAEJD", label: "Support education" },
   { icon: Users, title: "Community Development", text: "Support practical initiatives that strengthen families and underserved communities.", href: "https://pay.squadco.com/3SW9NE", label: "Support communities" },
   { icon: Stethoscope, title: "Healthcare Support", text: "Help extend community health awareness, screening and essential care initiatives.", href: "https://pay.squadco.com/JLZQ63", label: "Support healthcare" },
-  { icon: Accessibility, title: "Inclusion & Humanitarian Support", text: "Help advance dignity, inclusion and practical assistance for people facing vulnerability.", href: "https://pay.squadco.com/DNRK9E", label: "Support inclusion" }
+  { icon: Accessibility, title: "Community Impact", text: "Help advance dignity, inclusion and practical assistance for people facing vulnerability.", href: "https://pay.squadco.com/DNRK9E", label: "Support community impact" }
 ];
 
 export default function Donate() {
