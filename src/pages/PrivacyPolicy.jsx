@@ -7,7 +7,7 @@ export default function PrivacyPolicy() {
       eyebrow="PRIVACY POLICY"
       title="Your privacy matters to us."
       text="This Privacy Policy explains how Faith Clinic Foundation handles personal information when you use our websites, services and digital programmes, including FaithLearn AI."
-      background="/backgrounds/work-community-bg.jpg"
+      background="/gallery/education-empowerment-team.jpg"
     />
 
     <section className="section">
