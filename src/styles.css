@@ -433,7 +433,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
 .hero-home .hero-photo-grid{
   display:grid;
   grid-template-columns:1.08fr .92fr;
-  grid-template-rows:1fr 1fr;
+  grid-template-rows:repeat(3,minmax(0,1fr));
   gap:10px;
   padding:clamp(16px,2vw,26px);
   min-height:560px;
@@ -448,7 +448,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
   border-radius:12px;
   box-shadow:0 12px 28px rgba(0,0,0,.16);
 }
-.hero-home .hero-photo-grid img:first-child{grid-row:span 2}
+.hero-home .hero-photo-grid img:first-child{grid-row:span 3}
 @media(max-width:850px){
   .hero-home .hero-photo-grid{min-height:0;height:440px;padding:12px;gap:8px}
   .hero-home .hero-photo-grid img{min-height:0;height:100%;border-radius:9px}
