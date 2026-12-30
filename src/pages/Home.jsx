@@ -55,7 +55,6 @@ export default function Home() {
         </div>
         <div className="scholarship-home-actions">
           <a className="btn btn-primary" href="https://pay.squadco.com/WGTYM8" target="_blank" rel="noopener noreferrer">Support our scholarship program <ArrowRight size={17}/></a>
-          <a className="btn btn-dark" href="https://pay.squadco.com/5WAEJD" target="_blank" rel="noopener noreferrer">Donate to education <ArrowRight size={17}/></a>
         </div>
       </div>
     </section>
