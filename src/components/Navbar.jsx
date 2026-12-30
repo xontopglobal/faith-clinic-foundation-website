@@ -19,7 +19,7 @@ export default function Navbar() {
     <>
       <div className="topbar">
         <div className="container topbar-inner">
-          <span>Faith Clinic Foundation International</span>
+          <span>Faith Clinic Foundation</span>
           <span className="topbar-right">Serving communities in Nigeria <i/> <a href="mailto:faithcfoundation@gmail.com">faithcfoundation@gmail.com</a></span>
         </div>
       </div>
@@ -27,7 +27,7 @@ export default function Navbar() {
         <div className="container nav-inner">
           <Link to="/" className="brand" onClick={close} aria-label="Faith Clinic Foundation home">
             <img className="brand-logo" src="/gallery/fcf-logo.jpg" alt="Faith Clinic Foundation logo"/>
-            <span><b>FAITH CLINIC</b><small>FOUNDATION INTERNATIONAL</small></span>
+            <span><b>FAITH CLINIC</b><small>FOUNDATION</small></span>
           </Link>
           <button className="menu-btn" onClick={() => setOpen(!open)} aria-label={open ? "Close navigation" : "Open navigation"} aria-expanded={open} aria-controls="primary-navigation">
             {open ? <X/> : <Menu/>}
