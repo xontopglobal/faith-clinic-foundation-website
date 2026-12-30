@@ -128,7 +128,7 @@ export default function Transparency() {
           <div className="story-quote">
             <span>OUR GOVERNANCE PRINCIPLE</span>
             <strong>Integrity, compassion, accountability and responsible service.</strong>
-            <small>Faith Clinic Foundation International</small>
+            <small>Faith Clinic Foundation</small>
           </div>
         </div>
       </div>
