@@ -397,3 +397,23 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
  .impact-story-copy p{font-size:14px;line-height:1.8}
  .impact-story-photo img{border-radius:12px}
 }
+
+
+/* Homepage impact teaser and dedicated impact story page */
+.impact-teaser-section{background:#f4f6fa}
+.impact-teaser{display:grid;grid-template-columns:minmax(260px,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,58px);align-items:center}
+.impact-teaser>img{width:100%;height:100%;max-height:440px;object-fit:cover;object-position:center;border-radius:16px;box-shadow:0 14px 36px rgba(12,35,70,.13)}
+.impact-teaser-copy h2{margin:10px 0 8px}
+.impact-teaser-copy>p:not(.impact-story-subtitle){color:#596579;line-height:1.8;max-width:580px}
+.impact-page-hero{background:#102e59;color:#fff;padding:64px 0}
+.impact-page-hero h1{max-width:850px}
+.impact-page-hero .impact-story-subtitle{color:#f1c84b}
+.impact-article{max-width:1050px}
+.impact-article-photo{margin:0 0 32px}
+.impact-article-photo img{display:block;width:100%;height:auto;max-height:780px;object-fit:contain;object-position:center;border-radius:14px;background:#f2f2f2}
+.impact-article-photo figcaption{font-size:13px;color:#64748b;margin-top:10px}
+.impact-article-copy{max-width:900px;margin:auto}
+.impact-article-copy p{font-size:16px;line-height:1.9;color:#4b5b70;margin:0 0 20px}
+.impact-article-copy .impact-story-closing{font-weight:700;color:#12356b;font-size:18px}
+.impact-article-copy .hero-actions{margin-top:26px;flex-wrap:wrap}
+@media(max-width:760px){.impact-teaser{grid-template-columns:1fr;gap:24px}.impact-teaser>img{max-height:none}.impact-article-copy p{font-size:15px;line-height:1.85}.impact-page-hero{padding:44px 0}}
