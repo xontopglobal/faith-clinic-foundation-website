@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import { Menu, X, HeartHandshake, ChevronDown } from "lucide-react";
+import { Menu, X, HeartHandshake } from "lucide-react";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
