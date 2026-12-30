@@ -526,3 +526,16 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
 @keyframes workSlideIn{from{opacity:.55;transform:translateX(14px)}to{opacity:1;transform:translateX(0)}}
 @media(max-width:650px){.work-slider-feature{border-radius:13px}.work-slider-feature img{height:clamp(300px,100vw,430px)}.work-slider-feature figcaption{padding:36px 15px 15px;font-size:14px}.work-slider-arrow{width:39px;height:39px}.work-slider-prev{left:9px}.work-slider-next{right:9px}.work-slider-thumb{flex-basis:94px;height:70px}.work-donation-actions{display:grid;grid-template-columns:1fr}.work-donation-actions .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){.work-slider-feature,.work-slider-arrow,.work-slider-thumb{animation:none;transition:none}}
+
+
+/* Homepage feature linking to the sustainable education article */
+.sustainable-home-section{background:#f5f7fb}
+.sustainable-home-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,54px);align-items:center;max-width:1120px}
+.sustainable-home-photo{overflow:hidden;border-radius:18px;box-shadow:0 16px 40px rgba(9,34,75,.14)}
+.sustainable-home-photo img{display:block;width:100%;height:clamp(280px,38vw,440px);object-fit:cover}
+.sustainable-home-copy h2{margin:12px 0 14px;color:var(--blue);font-size:clamp(27px,3.4vw,40px);line-height:1.2}
+.sustainable-home-copy h2 a{color:inherit;text-decoration:none}
+.sustainable-home-copy h2 a:hover{text-decoration:underline;text-decoration-color:#d7aa28;text-underline-offset:5px}
+.sustainable-home-copy p{color:#596579;line-height:1.8;margin:0 0 20px}
+.sustainable-support-action{margin-top:30px}
+@media(max-width:760px){.sustainable-home-card{grid-template-columns:1fr}.sustainable-home-photo img{height:clamp(250px,75vw,390px)}.sustainable-home-copy h2{font-size:clamp(27px,7vw,36px)}}
