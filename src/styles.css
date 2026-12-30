@@ -174,3 +174,37 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
 @media(prefers-reduced-motion:reduce){
  .btn,.card,.field-image img{transition:none!important}
 }
+
+/* Faith Partners Circle campaign block */
+.faith-partners-section{position:relative;overflow:hidden;padding:86px 0;background:linear-gradient(135deg,#09234d 0%,#123b75 58%,#0b2d70 100%)}
+.faith-partners-section:before{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(255,255,255,.09);border-radius:50%;right:-160px;top:-230px;pointer-events:none}
+.faith-partners-wrap{position:relative;z-index:1;max-width:900px}
+.faith-partners-card{overflow:hidden;background:#fff;border-radius:18px;box-shadow:0 24px 70px rgba(0,0,0,.24)}
+.faith-partners-image{position:relative;height:390px;background:#dce4ec;overflow:hidden}
+.faith-partners-image img{width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.faith-partners-image:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(5,22,53,.42))}
+.faith-partners-image-label{position:absolute;z-index:1;left:24px;bottom:22px;display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;background:rgba(7,27,67,.86);color:#fff;font-size:11px;font-weight:800;letter-spacing:1.1px}
+.faith-partners-content{padding:42px 48px 45px}
+.faith-partners-content>.eyebrow{color:#9b7a13}
+.faith-partners-content h2{margin:10px 0 17px;color:#12356b;font-size:clamp(31px,4vw,45px)}
+.faith-partners-content p{max-width:760px;font-size:16px;line-height:1.75;color:#536174;margin:0 0 14px}
+.faith-partners-content .faith-partners-lead{font-size:17px;color:#26364d;font-weight:600}
+.faith-partners-promise{display:flex;align-items:flex-start;gap:14px;margin:24px 0;padding:18px 19px;background:#f4f7fa;border-left:4px solid #f2c94c;border-radius:0 10px 10px 0}
+.faith-partners-promise>span{flex:0 0 38px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#e8eef7;color:#12356b}
+.faith-partners-promise p{margin:0;font-size:14px}
+.faith-partners-promise strong{color:#12356b;font-size:16px}
+.faith-partners-button{display:inline-flex;align-items:center;gap:9px;margin-top:5px}
+.faith-partners-note{display:block;margin-top:12px;color:#778397;font-size:11px;line-height:1.5}
+@media(max-width:760px){
+ .faith-partners-section{padding:54px 0}
+ .faith-partners-wrap{width:calc(100% - 32px)}
+ .faith-partners-card{border-radius:13px}
+ .faith-partners-image{height:260px}
+ .faith-partners-image-label{left:14px;bottom:14px;font-size:10px}
+ .faith-partners-content{padding:27px 22px 30px}
+ .faith-partners-content h2{font-size:32px}
+ .faith-partners-content p{font-size:15px;line-height:1.7}
+ .faith-partners-content .faith-partners-lead{font-size:16px}
+ .faith-partners-promise{padding:15px;gap:11px}
+ .faith-partners-button{width:100%;justify-content:center}
+}
