@@ -12,7 +12,7 @@ const givingOptions = [
 
 export default function Donate() {
   return <>
-    <PageHero eyebrow="GIVE WITH PURPOSE" title="Your generosity can open doors." text="Every contribution helps Faith Clinic Foundation support children, families and communities through practical programmes and opportunities." background="/backgrounds/education-bg.jpg"/>
+    <PageHero eyebrow="GIVE WITH PURPOSE" title="Your generosity can open doors." text="Every contribution helps Faith Clinic Foundation support children, families and communities through practical programmes and opportunities." background="/gallery/education-empowerment-group.jpg"/>
     <section className="section donation-intro">
       <div className="container donate-layout">
         <div>
