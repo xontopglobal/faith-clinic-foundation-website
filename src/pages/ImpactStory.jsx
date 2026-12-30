@@ -14,7 +14,7 @@ export default function ImpactStory() {
     <section className="section">
       <div className="container impact-article">
         <figure className="impact-article-photo">
-          <img src="/gallery/back-to-school-2.jpg" alt="Faith Clinic Foundation team presenting a school backpack to a pupil during a community outreach" />
+          <img src="/gallery/fcf-school-outreach-2.jpg" alt="Faith Clinic Foundation team presenting a school backpack to a pupil during a community outreach" />
           <figcaption>Supporting children with school materials and encouragement to continue their education.</figcaption>
         </figure>
         <article className="impact-article-copy">
