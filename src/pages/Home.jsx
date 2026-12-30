@@ -1,6 +1,6 @@
-import React from "react";
+import React, { useRef } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BookOpen, HeartPulse, UsersRound, HandHeart, Accessibility, GraduationCap, ShieldCheck, Stethoscope } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, BookOpen, HeartPulse, UsersRound, HandHeart, GraduationCap, ShieldCheck, Stethoscope } from "lucide-react";
 
 const pillars = [
   { icon: GraduationCap, title: "Education for every child", text: "Scholarships, schoolbags, learning materials and support that help children stay in school." },
@@ -15,11 +15,13 @@ const stories = [
 ];
 
 export default function Home() {
+  const storyTrack = useRef(null);
+  const slideStories = (direction) => storyTrack.current?.scrollBy({ left: direction * Math.max(320, storyTrack.current.clientWidth * 0.78), behavior: "smooth" });
   return <>
     <section className="hero hero-home">
       <div className="hero-shade" />
       <div className="container hero-content">
-        <span className="eyebrow light hero-kicker">FAITH CLINIC FOUNDATION · NIGERIA</span>
+        <span className="eyebrow light hero-kicker">FAITH CLINIC FOUNDATION</span>
         <h1>Every child deserves a chance. <em>Every community deserves hope.</em></h1>
         <p>We work with underserved communities to expand access to education, improve community health and create opportunities for people to build a better future.</p>
         <div className="hero-actions">
@@ -57,7 +59,15 @@ export default function Home() {
 
     <section className="section field-section">
       <div className="container"><div className="section-head"><div><span className="eyebrow">OUR WORK IN ACTION</span><h2>People. Progress. Possibility.</h2></div><Link className="text-link" to="/gallery">View our gallery <ArrowRight size={17}/></Link></div>
-        <div className="cards three field-cards">{stories.map(s=><article className="card field-card" key={s.title}><div className="field-image"><img src={s.image} alt={s.title} loading="lazy"/></div><div className="field-copy"><span className="eyebrow">{s.tag}</span><h3>{s.title}</h3><p>{s.text}</p><Link className="text-link" to="/our-work">Discover more <ArrowRight size={16}/></Link></div></article>)}</div>
+        <div className="field-carousel-shell">
+          <div className="field-carousel-controls" aria-label="Story slider controls">
+            <button type="button" onClick={() => slideStories(-1)} aria-label="Previous stories"><ChevronLeft size={20}/></button>
+            <button type="button" onClick={() => slideStories(1)} aria-label="Next stories"><ChevronRight size={20}/></button>
+          </div>
+          <div className="field-carousel-track" ref={storyTrack} tabIndex={0} aria-label="Featured foundation stories">
+            {stories.map(s=><article className="card field-card" key={s.title}><div className="field-image"><img src={s.image} alt={s.title} loading="lazy"/></div><div className="field-copy"><span className="eyebrow">{s.tag}</span><h3>{s.title}</h3><p>{s.text}</p><Link className="text-link" to="/our-work">Discover more <ArrowRight size={16}/></Link></div></article>)}
+          </div>
+        </div>
       </div>
     </section>
 
