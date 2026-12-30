@@ -1,7 +1,7 @@
 import React from "react";
 import PageHero from "../components/PageHero";
 import FaithPartnersCircle from "../components/FaithPartnersCircle";
-import { Heart, School, Users, Stethoscope, Accessibility, ArrowUpRight, ShieldCheck } from "lucide-react";
+import { Heart, School, Users, Stethoscope, Accessibility, ArrowUpRight } from "lucide-react";
 
 const givingOptions = [
   { icon: Heart, title: "General Donation", text: "Contribute to the Foundation's priority programmes and community support activities.", href: "https://pay.squadco.com/WGTYM8", label: "Give to the Foundation" },
@@ -27,16 +27,15 @@ export default function Donate() {
             <p><Users/> Women and youth empowerment</p>
             <p><Accessibility/> Disability inclusion and humanitarian support</p>
           </div>
-          <div className="donation-assurance"><ShieldCheck size={21}/><span>Payments are handled through the Foundation's official Squad payment pages. Please retain your payment confirmation for your records.</span></div>
         </div>
         <aside className="donate-box">
           <span className="eyebrow">YOUR GIFT MAKES A DIFFERENCE</span>
           <h2>Choose where to make an impact.</h2>
-          <p>Select a giving option below to continue to the secure payment page.</p>
+          <p>Select the area you would like to support.</p>
           <div className="donation-links">
             <article className="donation-option quickteller-option">
               <span className="donation-option-icon"><Heart size={21}/></span>
-              <div><strong>Donate with Quickteller</strong><p>Continue to the Foundation's Quickteller payment page.</p><a href="https://business.quickteller.com/link/pay/FaithClyHpM1" target="_blank" rel="noopener noreferrer">Donate via Quickteller <ArrowUpRight size={15}/></a></div>
+              <div><strong>Make a general donation</strong><p>Support the Foundation's work across its programmes and communities.</p><a href="https://business.quickteller.com/link/pay/FaithClyHpM1" target="_blank" rel="noopener noreferrer">Donate now <ArrowUpRight size={15}/></a></div>
             </article>
             {givingOptions.map(({icon:Icon,title,text,href,label}) => <article className="donation-option" key={title}>
               <span className="donation-option-icon"><Icon size={21}/></span>
