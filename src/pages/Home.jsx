@@ -1,6 +1,7 @@
 import React, { useRef } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronLeft, ChevronRight, BookOpen, HeartPulse, UsersRound, HandHeart, GraduationCap, ShieldCheck, Stethoscope } from "lucide-react";
+import FaithPartnersCircle from "../components/FaithPartnersCircle";
 
 const pillars = [
   { icon: GraduationCap, title: "Education for every child", text: "Scholarships, schoolbags, learning materials and support that help children stay in school." },
@@ -72,6 +73,8 @@ export default function Home() {
     </section>
 
     <section className="section soft"><div className="container programme-cta"><div><span className="eyebrow">OUR PROGRAMMES</span><h2>Building healthier, educated and more resilient communities.</h2><p>From education support and healthcare outreach to skills development and inclusion, our programmes respond to real community needs.</p><Link className="btn btn-primary" to="/programs">Explore our programmes <ArrowRight size={17}/></Link></div><div className="programme-list"><div className="programme-list-item"><span>01</span><div><strong>Education & scholarships</strong><p>Learning materials, school support and scholarships.</p></div></div><div className="programme-list-item"><span>02</span><div><strong>Community health</strong><p>Health education, screening and wellbeing support.</p></div></div><div className="programme-list-item"><span>03</span><div><strong>Community development</strong><p>Local partnerships and practical community initiatives.</p></div></div><div className="programme-list-item"><span>04</span><div><strong>Women & youth empowerment</strong><p>Skills, entrepreneurship and inclusive opportunities.</p></div></div></div></div></section>
+
+    <FaithPartnersCircle />
 
     <section className="cta cta-home"><div className="container cta-inner"><div><span className="eyebrow light">BE PART OF THE CHANGE</span><h2>Help a child learn. Help a community thrive.</h2><p>Your donation, time or partnership can help turn hope into practical action.</p></div><div className="hero-actions"><Link className="btn btn-primary" to="/donate">Donate today <ArrowRight size={17}/></Link><Link className="btn btn-outline-light" to="/get-involved">Volunteer or partner</Link></div></div></section>
   </>;
