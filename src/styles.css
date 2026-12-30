@@ -428,3 +428,31 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
 .amadugba-project .impact-teaser-copy>p:not(.impact-story-subtitle){max-width:800px}
 .impact-article-copy h2{font-size:clamp(25px,3vw,32px);margin:38px 0 14px;color:var(--blue)}
 @media(max-width:760px){.amadugba-project{grid-template-columns:1fr}.amadugba-project .impact-teaser-copy h2{font-size:clamp(30px,8vw,40px)}}
+
+/* Homepage photo collage: showcase several real foundation activities without text over photos. */
+.hero-home .hero-photo-grid{
+  display:grid;
+  grid-template-columns:1.08fr .92fr;
+  grid-template-rows:1fr 1fr;
+  gap:10px;
+  padding:clamp(16px,2vw,26px);
+  min-height:560px;
+  background:#092b61;
+}
+.hero-home .hero-photo-grid img{
+  width:100%;
+  height:100%;
+  min-height:0;
+  max-height:none;
+  object-fit:cover;
+  border-radius:12px;
+  box-shadow:0 12px 28px rgba(0,0,0,.16);
+}
+.hero-home .hero-photo-grid img:first-child{grid-row:span 2}
+@media(max-width:850px){
+  .hero-home .hero-photo-grid{min-height:0;height:440px;padding:12px;gap:8px}
+  .hero-home .hero-photo-grid img{min-height:0;height:100%;border-radius:9px}
+}
+@media(max-width:600px){
+  .hero-home .hero-photo-grid{height:360px;padding:10px;gap:7px}
+}
