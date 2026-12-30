@@ -106,6 +106,17 @@ export default function Home() {
       </div>
     </section>
 
+    <section className="section becheve-home-section">
+      <div className="container becheve-home-card">
+        <div className="becheve-home-copy">
+          <span className="eyebrow">GIRL-CHILD PROTECTION · CROSS RIVER STATE</span>
+          <h2><Link to="/becheve">Becheve: Where Girls Are Sold Into Marriage for Debt Settlement</Link></h2>
+          <p>Learn about the impact of the Becheve practice and Faith Clinic Foundation’s long-term commitment to protecting vulnerable girls through education, family empowerment, community engagement and advocacy.</p>
+          <Link className="text-link" to="/becheve">Read about the Becheve project <ArrowRight size={17}/></Link>
+        </div>
+      </div>
+    </section>
+
     <section className="section focus-section">
       <div className="container">
         <div className="section-head"><div><span className="eyebrow">OUR CORE AREAS</span><h2>Four pillars. One community mission.</h2></div><p>We focus on practical, people-centred action that can make a lasting difference.</p></div>
