@@ -19,6 +19,7 @@ import Transparency from "./pages/Transparency";
 import EducationProjectReport from "./pages/EducationProjectReport";
 import ImpactStory from "./pages/ImpactStory";
 import SustainableEducation from "./pages/SustainableEducation";
+import BecheveProject from "./pages/BecheveProject";
 
 export default function App() {
   return (
@@ -38,6 +39,7 @@ export default function App() {
           <Route path="/education-project-report" element={<EducationProjectReport />} />
           <Route path="/impact-story" element={<ImpactStory />} />
           <Route path="/sustainable-education" element={<SustainableEducation />} />
+          <Route path="/becheve" element={<BecheveProject />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/get-involved" element={<GetInvolved />} />
           <Route path="/donate" element={<Donate />} />
