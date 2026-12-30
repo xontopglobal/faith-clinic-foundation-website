@@ -1,6 +1,6 @@
-import React from "react";
+import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, MapPin, UsersRound, BookOpen, HeartHandshake } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, MapPin, UsersRound, BookOpen, HeartHandshake } from "lucide-react";
 import PageHero from "../components/PageHero";
 
 const photos = [
@@ -18,6 +18,8 @@ const photos = [
 ];
 
 export default function OurWork() {
+  const [activePhoto, setActivePhoto] = useState(0);
+  const showPhoto = (direction) => setActivePhoto((current) => (current + direction + photos.length) % photos.length);
   return <>
     <PageHero
       eyebrow="OUR WORK"
@@ -65,11 +67,22 @@ export default function OurWork() {
         <div className="section-head">
           <div><span className="eyebrow">FIELD PHOTOS</span><h2>Amandugba outreach gallery</h2></div>
         </div>
-        <div className="work-gallery">
-          {photos.map(([src, caption]) => <figure className="work-photo" key={src}>
-            <img src={src} alt={caption} loading="lazy" />
-            <figcaption>{caption}</figcaption>
-          </figure>)}
+        <div className="work-slider" aria-label="Amandugba outreach photo slider">
+          <div className="work-slider-stage">
+            <button className="work-slider-arrow work-slider-prev" type="button" onClick={() => showPhoto(-1)} aria-label="Previous photo"><ChevronLeft size={24}/></button>
+            <figure className="work-slider-feature" key={photos[activePhoto][0]}>
+              <img src={photos[activePhoto][0]} alt={photos[activePhoto][1]} loading="lazy"/>
+              <figcaption>{photos[activePhoto][1]}</figcaption>
+            </figure>
+            <button className="work-slider-arrow work-slider-next" type="button" onClick={() => showPhoto(1)} aria-label="Next photo"><ChevronRight size={24}/></button>
+          </div>
+          <div className="work-slider-thumbs" aria-label="Choose an outreach photo">
+            {photos.map(([src, caption], index) => <button className={index === activePhoto ? "work-slider-thumb is-active" : "work-slider-thumb"} type="button" key={src} onClick={() => setActivePhoto(index)} aria-label={`Show photo ${index + 1}: ${caption}`} aria-pressed={index === activePhoto}>
+              <img src={src} alt="" loading="lazy"/>
+              <span>{String(index + 1).padStart(2, "0")}</span>
+            </button>)}
+          </div>
+          <p className="work-slider-hint">Use the arrows or select a thumbnail to explore the outreach photographs.</p>
         </div>
       </div>
     </section>
@@ -170,8 +183,10 @@ export default function OurWork() {
         <span className="eyebrow">SUPPORT THE WORK</span>
         <h2>Help us reach more schools and communities.</h2>
         <p>Your support can help us continue educational empowerment, scholarship support, healthcare outreach and community development.</p>
-        <div className="hero-actions" style={{justifyContent:"center"}}>
-          <Link className="btn btn-primary" to="/donate">Make a Donation</Link>
+        <div className="work-donation-actions">
+          <Link className="btn btn-primary" to="/donate">View donation options <ArrowRight size={17}/></Link>
+          <a className="btn btn-outline-dark" href="https://business.quickteller.com/link/pay/FaithClyHpM1" target="_blank" rel="noopener noreferrer">Donate with Quickteller <ArrowRight size={17}/></a>
+          <a className="btn btn-outline-dark" href="https://pay.squadco.com/5WAEJD" target="_blank" rel="noopener noreferrer">Donate with SquadCo <ArrowRight size={17}/></a>
           <Link className="btn btn-outline-dark" to="/get-involved">Get Involved</Link>
         </div>
       </div>

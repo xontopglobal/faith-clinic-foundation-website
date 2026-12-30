@@ -505,3 +505,24 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
 @keyframes scholarshipSlideIn{from{opacity:.45;transform:translateX(18px)}to{opacity:1;transform:translateX(0)}}
 @media(max-width:700px){.scholarship-slider-feature{min-height:300px;border-radius:16px}.scholarship-slider-feature img{height:clamp(300px,105vw,440px)}.scholarship-slider-feature figcaption{padding:38px 16px 16px}.scholarship-slider-arrow{width:40px;height:40px}.scholarship-slider-prev{left:10px}.scholarship-slider-next{right:10px}.scholarship-thumb{flex-basis:100px;height:76px}}
 @media(prefers-reduced-motion:reduce){.scholarship-slider-feature{animation:none}.scholarship-slider-arrow,.scholarship-thumb{transition:none}}
+
+/* Our Work: accessible photo slider for the Amandugba outreach */
+.work-slider{max-width:1050px;margin:0 auto}
+.work-slider-stage{position:relative}
+.work-slider-feature{position:relative;margin:0;overflow:hidden;border-radius:18px;background:#0b2d70;box-shadow:0 16px 42px rgba(13,39,83,.13);animation:workSlideIn .32s ease both}
+.work-slider-feature img{display:block;width:100%;height:clamp(340px,52vw,590px);object-fit:contain;background:#102b58}
+.work-slider-feature figcaption{position:absolute;left:0;right:0;bottom:0;padding:42px 24px 20px;background:linear-gradient(transparent,rgba(4,18,43,.9));color:#fff;font:700 16px/1.5 Manrope,Arial,sans-serif}
+.work-slider-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:46px;height:46px;border:0;border-radius:50%;display:grid;place-items:center;background:#fff;color:#12356b;box-shadow:0 5px 18px rgba(0,0,0,.2);cursor:pointer;transition:background .2s,transform .2s}
+.work-slider-arrow:hover{background:#f2c94c;transform:translateY(-50%) scale(1.05)}
+.work-slider-prev{left:16px}.work-slider-next{right:16px}
+.work-slider-thumbs{display:flex;gap:11px;overflow-x:auto;padding:15px 2px 8px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#aebed5 transparent}
+.work-slider-thumb{position:relative;flex:0 0 116px;height:82px;padding:0;border:3px solid transparent;border-radius:10px;overflow:hidden;background:#e8edf4;cursor:pointer;opacity:.72;scroll-snap-align:start;transition:opacity .2s,border-color .2s,transform .2s}
+.work-slider-thumb:hover{opacity:1;transform:translateY(-2px)}
+.work-slider-thumb.is-active{opacity:1;border-color:#e6b92f;box-shadow:0 4px 13px rgba(12,42,90,.15)}
+.work-slider-thumb img{width:100%;height:100%;object-fit:cover}
+.work-slider-thumb span{position:absolute;right:5px;bottom:4px;padding:2px 5px;border-radius:4px;background:rgba(5,22,53,.8);color:#fff;font-size:10px;font-weight:800}
+.work-slider-hint{text-align:center;font-size:12px;color:#718096;margin:7px 0 0}
+.work-donation-actions{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin-top:25px}
+@keyframes workSlideIn{from{opacity:.55;transform:translateX(14px)}to{opacity:1;transform:translateX(0)}}
+@media(max-width:650px){.work-slider-feature{border-radius:13px}.work-slider-feature img{height:clamp(300px,100vw,430px)}.work-slider-feature figcaption{padding:36px 15px 15px;font-size:14px}.work-slider-arrow{width:39px;height:39px}.work-slider-prev{left:9px}.work-slider-next{right:9px}.work-slider-thumb{flex-basis:94px;height:70px}.work-donation-actions{display:grid;grid-template-columns:1fr}.work-donation-actions .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.work-slider-feature,.work-slider-arrow,.work-slider-thumb{animation:none;transition:none}}
