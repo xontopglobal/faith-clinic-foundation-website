@@ -9,7 +9,7 @@ export default function About() {
       eyebrow="ABOUT FAITH CLINIC FOUNDATION"
       title="Restoring hope, empowering communities, changing lives."
       text="Faith Clinic Foundation is a humanitarian and community-focused organisation working to support vulnerable children, families and underserved communities through education, healthcare, empowerment and practical community development."
-      background="/backgrounds/about-community-bg.jpg"
+      background="/gallery/education-empowerment-team.jpg"
     />
 
     <section className="section">

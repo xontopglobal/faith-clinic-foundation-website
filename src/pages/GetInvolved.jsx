@@ -1,4 +1,4 @@
-import React from "react";
+import React from "react";\nimport { ArrowRight } from "lucide-react";
 import PageHero from "../components/PageHero";
 import { HeartHandshake, HandHeart, Users, Megaphone } from "lucide-react";
 
@@ -15,7 +15,7 @@ export default function GetInvolved() {
       eyebrow="GET INVOLVED"
       title="Become a voice of hope."
       text="Your time, skills, resources and voice can help strengthen educational, humanitarian and community development programmes."
-      background="/backgrounds/volunteer-message.jpg"
+      background="/gallery/education-empowerment-team.jpg"
     />
 
     <section className="section">
@@ -24,17 +24,7 @@ export default function GetInvolved() {
       </div>
     </section>
 
-    <section className="section message-panel-section">
-      <div className="container message-panel volunteer-message-panel">
-        <img src="/backgrounds/volunteer-message.jpg" alt="Become a voice of hope through volunteering with Faith Clinic Foundation" loading="lazy" />
-        <div className="message-panel-overlay">
-          <span className="eyebrow light">BECOME A VOICE OF HOPE</span>
-          <h2>Your time, skills and energy can strengthen a community.</h2>
-          <p>Volunteers can support educational outreach, community development, feeding initiatives, healthcare awareness, youth mentorship, advocacy, event coordination and media support.</p>
-          <a className="btn btn-primary" href="#volunteer-form">Apply to Volunteer</a>
-        </div>
-      </div>
-    </section>
+
 
     <section className="section soft" id="volunteer-form">
       <div className="container split">
@@ -55,7 +45,7 @@ export default function GetInvolved() {
           <label>Skills / Experience<textarea name="skills" rows="4" placeholder="Tell us briefly about your skills, experience or professional background" required /></label>
           <label>How would you like to contribute?<textarea name="message" rows="4" placeholder="Tell us how you would like to support FCF" required /></label>
           <label className="checkbox-label"><input type="checkbox" name="consent" value="yes" required /> I agree that Faith Clinic Foundation may contact me regarding volunteer opportunities.</label>
-          <button className="btn btn-primary full" type="submit">Submit Volunteer Application</button>
+          <p className="form-note">Submitting opens your email application with your answers prepared. You can review it before sending. This form does not upload information to this website.</p>\n          <button className="btn btn-primary full" type="submit">Continue to email application <ArrowRight size={17}/></button>
         </form>
       </div>
     </section>
@@ -64,7 +54,7 @@ export default function GetInvolved() {
       <div className="container narrow center">
         <span className="eyebrow">STAY CONNECTED</span>
         <h2>Follow the journey and hear about new opportunities.</h2>
-        <p>Subscribe to the FCF newsletter for occasional programme updates, community stories, volunteer opportunities and announcements.</p>
+        <p>For programme updates, community stories and volunteer opportunities, contact our team and ask to join the mailing list.</p><a className="btn btn-outline-dark" href="mailto:faithcfoundation@gmail.com?subject=FCF%20Updates%20Mailing%20List">Request email updates</a>
       </div>
     </section>
   </>;

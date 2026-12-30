@@ -1,121 +1,78 @@
-import React from "react";
+import React, { useRef } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BookOpen, HeartPulse, UsersRound, HandHeart } from "lucide-react";
-import { programs, gallery } from "../data";
+import { ArrowRight, ChevronLeft, ChevronRight, BookOpen, HeartPulse, UsersRound, HandHeart, GraduationCap, ShieldCheck, Stethoscope } from "lucide-react";
+
+const pillars = [
+  { icon: GraduationCap, title: "Education for every child", text: "Scholarships, schoolbags, learning materials and support that help children stay in school." },
+  { icon: HeartPulse, title: "Healthier communities", text: "Health awareness, community screening and practical support for family wellbeing." },
+  { icon: UsersRound, title: "Stronger communities", text: "Working with local people to respond to needs and build lasting community solutions." },
+  { icon: HandHeart, title: "Empowerment & inclusion", text: "Skills, entrepreneurship and inclusive opportunities for women, youth and people with disabilities." }
+];
+const stories = [
+  { image: "/gallery/education-empowerment-group.jpg", title: "Equipping children for school", tag: "EDUCATION", text: "Schoolbags and learning essentials help children approach each school day with confidence." },
+  { image: "/gallery/education-empowerment-team.jpg", title: "Working with local communities", tag: "COMMUNITY DEVELOPMENT", text: "We work alongside families, educators and community leaders to identify needs and support progress." },
+  { image: "/work/inclusion/disability-inclusion-outreach.jpg", title: "Dignity, access and inclusion", tag: "INCLUSION", text: "We believe every person deserves the opportunity to participate and thrive." }
+];
 
 export default function Home() {
-  return (
-    <>
-      <section className="hero">
-        <div className="hero-overlay"></div>
-        <div className="container hero-content">
-          <span className="eyebrow light">FAITH CLINIC FOUNDATION INTERNATIONAL</span>
-          <h1>Restoring hope.<br/><span>Building futures.</span></h1>
-          <p>We work with underserved communities to expand access to education, healthcare, skills, empowerment, inclusion and sustainable community development.</p>
-          <div className="hero-actions">
-            <Link className="btn btn-primary" to="/donate">Support Our Mission <ArrowRight size={18}/></Link>
-            <Link className="btn btn-light" to="/programs">Explore Our Work</Link>
-          </div>
+  const storyTrack = useRef(null);
+  const slideStories = (direction) => storyTrack.current?.scrollBy({ left: direction * Math.max(320, storyTrack.current.clientWidth * 0.78), behavior: "smooth" });
+  return <>
+    <section className="hero hero-home">
+      <div className="hero-shade" />
+      <div className="container hero-content">
+        <span className="eyebrow light hero-kicker">FAITH CLINIC FOUNDATION</span>
+        <h1>Every child deserves a chance. <em>Every community deserves hope.</em></h1>
+        <p>We work with underserved communities to expand access to education, improve community health and create opportunities for people to build a better future.</p>
+        <div className="hero-actions">
+          <Link className="btn btn-primary" to="/donate">Support our mission <ArrowRight size={18}/></Link>
+          <Link className="btn btn-outline-light" to="/our-work">Explore our impact</Link>
         </div>
-      </section>
+        <div className="hero-trust"><span><ShieldCheck size={17}/> Community-led action</span><span><HandHeart size={17}/> Compassion in practice</span></div>
+      </div>
+      <div className="hero-side-note"><strong>Hope starts with action</strong><span>Education · Health · Community</span></div>
+    </section>
 
-      <section className="section intro">
-        <div className="container split">
-          <div>
-            <span className="eyebrow">WHO WE ARE</span>
-            <h2>Putting people at the centre of community transformation.</h2>
-          </div>
-          <div>
-            <p className="lead">Faith Clinic Foundation is a nonprofit organization serving children, women, youth and communities in Nigeria and across Africa.</p>
-            <p>Our work is rooted in practical support: keeping children in school, providing learning materials, supporting health and wellbeing, building skills, and partnering with communities to create sustainable change.</p>
-            <Link className="text-link" to="/about">Learn more about FCF <ArrowRight size={16}/></Link>
-          </div>
-        </div>
-      </section>
+    <section className="welcome-band">
+      <div className="container welcome-inner">
+        <div><span className="eyebrow">OUR PURPOSE</span><h2>Opportunity should never be out of reach.</h2></div>
+        <p>Faith Clinic Foundation is a nonprofit organisation committed to supporting children, families and underserved communities through practical programmes that protect dignity and create opportunity.</p>
+        <Link className="text-link" to="/about">Discover our foundation <ArrowRight size={17}/></Link>
+      </div>
+    </section>
 
-      <section className="section soft">
-        <div className="container">
-          <div className="section-head">
-            <div><span className="eyebrow">OUR FOCUS</span><h2>Programs that create opportunity</h2></div>
-            <Link className="text-link" to="/what-we-do">View all programs <ArrowRight size={16}/></Link>
-          </div>
-          <div className="cards four">
-            {programs.map((p,i) => (
-              <article className="card program-card" key={p.title}>
-                <div className="icon">{[<BookOpen/>,<HeartPulse/>,<UsersRound/>,<HandHeart/>][i]}</div>
-                <h3>{p.title}</h3><p>{p.text}</p>
-              </article>
-            ))}
-          </div>
+    <section className="section focus-section">
+      <div className="container">
+        <div className="section-head"><div><span className="eyebrow">OUR CORE AREAS</span><h2>Four pillars. One community mission.</h2></div><p>We focus on practical, people-centred action that can make a lasting difference.</p></div>
+        <div className="cards four focus-cards">
+          {pillars.map(({icon:Icon,title,text}) => <article className="card focus-card" key={title}><div className="icon"><Icon size={25}/></div><h3>{title}</h3><p>{text}</p><Link className="card-arrow" to="/programs" aria-label={`Learn about ${title}`}><ArrowRight size={18}/></Link></article>)}
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section className="section">
-        <div className="container impact">
-          <div className="impact-copy">
-            <span className="eyebrow">EDUCATION IN ACTION</span>
-            <h2>Every child deserves the tools to learn.</h2>
-            <p>From school bags and writing materials to educational empowerment and scholarship support, FCF partners with communities to remove practical barriers to learning.</p>
-            <Link className="btn btn-dark" to="/our-work">See our impact <ArrowRight size={18}/></Link>
-          </div>
-          <div className="impact-photo">
-            <img src={gallery[1].src} alt="Children holding school bags provided through an FCF education initiative" />
-          </div>
-        </div>
-      </section>
+    <section className="section story-section">
+      <div className="container story-home-grid">
+        <div className="story-home-photo"><img src="/gallery/education-empowerment-group.jpg" alt="Children and community members participating in an education support programme" loading="lazy"/><div className="photo-tag"><span>EDUCATION SUPPORT</span><strong>Helping children move forward</strong></div></div>
+        <div className="story-home-copy"><span className="eyebrow">WHY WE EXIST</span><h2>Small acts of support can change the direction of a life.</h2><p className="lead">A schoolbag, a scholarship, access to care or a new skill can create possibilities that last for years.</p><p>Our work is rooted in compassion, partnership and the belief that communities thrive when people have access to the support and opportunities they need.</p><ul className="check-list"><li><BookOpen size={18}/> Helping children access education</li><li><Stethoscope size={18}/> Supporting healthier communities</li><li><UsersRound size={18}/> Strengthening families and local opportunity</li></ul><Link className="btn btn-dark" to="/about">Learn about our mission <ArrowRight size={17}/></Link></div>
+      </div>
+    </section>
 
-      <section className="section">
-        <div className="container">
-          <div className="section-head">
-            <div><span className="eyebrow">ISSUES THAT MATTER</span><h2>Education, equality and inclusion.</h2></div>
-            <Link className="text-link" to="/what-we-do">Learn about our focus <ArrowRight size={16}/></Link>
+    <section className="section field-section">
+      <div className="container"><div className="section-head"><div><span className="eyebrow">OUR WORK IN ACTION</span><h2>People. Progress. Possibility.</h2></div><Link className="text-link" to="/gallery">View our gallery <ArrowRight size={17}/></Link></div>
+        <div className="field-carousel-shell">
+          <div className="field-carousel-controls" aria-label="Story slider controls">
+            <button type="button" onClick={() => slideStories(-1)} aria-label="Previous stories"><ChevronLeft size={20}/></button>
+            <button type="button" onClick={() => slideStories(1)} aria-label="Next stories"><ChevronRight size={20}/></button>
           </div>
-          <div className="cards three">
-            <article className="card update-card">
-              <img src="/work/inclusion/education-support-pupil.jpg" alt="Child holding a Faith Clinic Foundation school backpack" loading="lazy" />
-              <div className="card-body"><span className="eyebrow">EDUCATION</span><h3>Equipping children to learn</h3><p>We support children and schools with practical educational resources that can help reduce barriers to learning.</p></div>
-            </article>
-            <article className="card update-card">
-              <img src="/work/inclusion/education-learning-support.jpg" alt="Educational learning support for a child" loading="lazy" />
-              <div className="card-body"><span className="eyebrow">GENDER EQUALITY</span><h3>Opportunity for women and girls</h3><p>We promote skills, participation and opportunity for women and girls as part of inclusive community development.</p></div>
-            </article>
-            <article className="card update-card">
-              <img src="/work/inclusion/disability-inclusion-outreach.jpg" alt="Community disability inclusion and support outreach" loading="lazy" />
-              <div className="card-body"><span className="eyebrow">DISABILITY INCLUSION</span><h3>People with disabilities matter</h3><p>We recognise the issues faced by people with disabilities and support dignity, inclusion, awareness and practical assistance.</p></div>
-            </article>
+          <div className="field-carousel-track" ref={storyTrack} tabIndex={0} aria-label="Featured foundation stories">
+            {stories.map(s=><article className="card field-card" key={s.title}><div className="field-image"><img src={s.image} alt={s.title} loading="lazy"/></div><div className="field-copy"><span className="eyebrow">{s.tag}</span><h3>{s.title}</h3><p>{s.text}</p><Link className="text-link" to="/our-work">Discover more <ArrowRight size={16}/></Link></div></article>)}
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section className="section soft">
-        <div className="container">
-          <div className="section-head">
-            <div><span className="eyebrow">LATEST UPDATE</span><h2>Education and school empowerment in our communities</h2></div>
-            <Link className="text-link" to="/our-work">View our work <ArrowRight size={16}/></Link>
-          </div>
-          <div className="cards three">
-            <article className="card update-card">
-              <img src="/work/amandugba/amandugba-event-banner.jpg" alt="Amandugba Community Primary School educational empowerment programme" loading="lazy" />
-              <div className="card-body"><span className="eyebrow">15 MARCH 2024 · IMO STATE</span><h3>Amandugba Community Primary School</h3><p>FCF visited Amandugba Community Primary School in Isu Local Government Area of Imo State, engaging community leaders, the headmistress, teachers and students as part of an educational empowerment outreach.</p><Link className="text-link" to="/our-work">Read the field story <ArrowRight size={16}/></Link></div>
-            </article>
-            <article className="card update-card">
-              <img src="/work/ofeme/ofeme-9.jpg" alt="Faith Clinic Foundation members with pupils and community members at Ofeme Community Primary School" loading="lazy" />
-              <div className="card-body"><span className="eyebrow">23 FEBRUARY 2024 · ABIA STATE</span><h3>Ofeme Community Primary School, Umuezeama, Ude-Alaike</h3><p>FCF members met with community elders, school leadership, teachers and students in Umuahia North Local Government Area of Abia State for an educational and school empowerment engagement.</p><Link className="text-link" to="/our-work">See the outreach <ArrowRight size={16}/></Link></div>
-            </article>
-            <article className="card update-card">
-              <img src="/work/umuchichi/umuchichi-2.png" alt="Educational empowerment at United Evangelical Nursery and Primary School, Umuchichi" loading="lazy" />
-              <div className="card-body"><span className="eyebrow">21 JULY 2023 · ABIA STATE</span><h3>United Evangelical Nursery and Primary School, Umuchichi</h3><p>FCF engaged the headmistress, teachers and pupils in Umuchichi, Aba, Obingwa Local Government Area, providing educational materials and school bags as practical learning support.</p><Link className="text-link" to="/our-work">Read the field story <ArrowRight size={16}/></Link></div>
-            </article>
-          </div>
-        </div>
-      </section>
+    <section className="section soft"><div className="container programme-cta"><div><span className="eyebrow">OUR PROGRAMMES</span><h2>Building healthier, educated and more resilient communities.</h2><p>From education support and healthcare outreach to skills development and inclusion, our programmes respond to real community needs.</p><Link className="btn btn-primary" to="/programs">Explore our programmes <ArrowRight size={17}/></Link></div><div className="programme-list"><div className="programme-list-item"><span>01</span><div><strong>Education & scholarships</strong><p>Learning materials, school support and scholarships.</p></div></div><div className="programme-list-item"><span>02</span><div><strong>Community health</strong><p>Health education, screening and wellbeing support.</p></div></div><div className="programme-list-item"><span>03</span><div><strong>Community development</strong><p>Local partnerships and practical community initiatives.</p></div></div><div className="programme-list-item"><span>04</span><div><strong>Women & youth empowerment</strong><p>Skills, entrepreneurship and inclusive opportunities.</p></div></div></div></div></section>
 
-      <section className="cta">
-        <div className="container cta-inner">
-          <div><span className="eyebrow light">JOIN THE MISSION</span><h2>Help us reach more children and families.</h2></div>
-          <div className="hero-actions"><Link className="btn btn-primary" to="/donate">Donate Now</Link><Link className="btn btn-outline-light" to="/get-involved">Volunteer</Link></div>
-        </div>
-      </section>
-    </>
-  );
+    <section className="cta cta-home"><div className="container cta-inner"><div><span className="eyebrow light">BE PART OF THE CHANGE</span><h2>Help a child learn. Help a community thrive.</h2><p>Your donation, time or partnership can help turn hope into practical action.</p></div><div className="hero-actions"><Link className="btn btn-primary" to="/donate">Donate today <ArrowRight size={17}/></Link><Link className="btn btn-outline-light" to="/get-involved">Volunteer or partner</Link></div></div></section>
+  </>;
 }

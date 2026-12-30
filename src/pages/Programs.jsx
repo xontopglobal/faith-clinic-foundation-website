@@ -1,4 +1,4 @@
-import React from "react";
+import React from "react";\nimport { Link } from "react-router-dom";\nimport { ArrowRight } from "lucide-react";
 import PageHero from "../components/PageHero";
 import { programs } from "../data";
 
@@ -7,8 +7,8 @@ export default function Programs() {
     <PageHero
       eyebrow="OUR PROGRAMS"
       title="Practical support. Sustainable opportunity."
-      text="Our programmes respond to education, health, livelihood, inclusion and community-development needs."
-      background="/backgrounds/education-bg.jpg"
+      text="Our programmes focus on education, community health and community development, alongside empowerment and inclusion."
+      background="/gallery/education-empowerment-group.jpg"
     />
     <section className="section">
       <div className="container">
@@ -29,7 +29,7 @@ export default function Programs() {
           </div>
         </div>
         <p className="section-intro">
-          Your generosity helps Faith Clinic Foundation International reach children,
+          Your generosity helps Faith Clinic Foundation reach children,
           families and communities with practical support. Choose an area below to make
           your contribution.
         </p>
@@ -80,14 +80,10 @@ export default function Programs() {
       </div>
     </section>
 
-    <section className="section message-panel-section">
-      <div className="container message-panel education-message-panel">
-        <img src="/backgrounds/education-message.jpg" alt="Building hope through education at Faith Clinic Foundation" loading="lazy" />
-        <div className="message-panel-overlay">
-          <span className="eyebrow light">BUILDING HOPE THROUGH EDUCATION</span>
-          <h2>Education can open the door to a different future.</h2>
-          <p>Support school materials, scholarships, teacher support, community educational outreach and skills initiatives that help children and young people pursue opportunity.</p>
-        </div>
+    <section className="section education-feature">
+      <div className="container education-feature-inner">
+        <div><span className="eyebrow">EDUCATION IS A PATHWAY TO POSSIBILITY</span><h2>Help children stay in school and pursue their potential.</h2><p>Support school materials, scholarships, teacher support and community educational outreach that help children and young people pursue opportunity.</p><Link className="btn btn-primary" to="/donate">Support education <ArrowRight size={17}/></Link></div>
+        <img src="/work/amandugba/amandugba-4.jpg" alt="Children participating in Faith Clinic Foundation's school empowerment outreach" loading="lazy"/>
       </div>
     </section>
   </>;
