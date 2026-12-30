@@ -21,7 +21,7 @@ export default function App() {
   return (
     <div className="app">
       <Navbar />
-      <main>
+      <main id="main-content">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
