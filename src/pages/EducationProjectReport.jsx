@@ -4,14 +4,14 @@ import { ArrowRight, Download, BookOpen, GraduationCap, MapPin, UsersRound, Hear
 import PageHero from "../components/PageHero";
 
 const outcomes = [
-  ["500", "Pupils empowered", "Total across both schools"],
-  ["300", "Pupils supported at Amadugba", "Imo State"],
-  ["200", "Pupils supported at Ofeme", "Abia State"],
+  ["195", "Pupils empowered", "Total across both schools"],
+  ["95", "Pupils supported at Amadugba", "Imo State"],
+  ["100", "Pupils supported at Ofeme", "Abia State"],
   ["2", "Rural communities reached", "Imo and Abia"]
 ];
 
 const activities = [
-  { title: "Educational materials", text: "Exercise books, pens, pencils, school supplies and learning support materials were distributed to pupils free of charge.", icon: PackageCheck },
+  { title: "Educational materials", text: "School bags, exercise books, writing materials and toiletry items were distributed to pupils free of charge.", icon: PackageCheck },
   { title: "Student motivation and mentorship", text: "Volunteers encouraged pupils through inspirational talks, educational encouragement and mentorship interactions.", icon: GraduationCap },
   { title: "Community engagement", text: "The Foundation engaged parents, teachers and community leaders to strengthen local support for children's education.", icon: UsersRound }
 ];
@@ -53,7 +53,7 @@ export default function EducationProjectReport() {
         <div className="report-stat-grid">
           {outcomes.map(([number,label,detail])=><article className="report-stat" key={label}><strong>{number}</strong><span>{label}</span><small>{detail}</small></article>)}
         </div>
-        <p className="report-data-note"><strong>Beneficiary breakdown:</strong> The Foundation reports a total of 500 pupils empowered through the 2024–2025 education empowerment project: 300 pupils at Amadugba Community Primary School in Imo State and 200 pupils at Umuezeama Ude-Alaike Ofeme Community Primary School in Abia State. The two school-level figures add up to the overall project total of 500 pupils.</p>
+        <p className="report-data-note"><strong>Beneficiary breakdown:</strong> The Foundation reports a total of 195 pupils reached through the 2024–2025 education empowerment project: 95 pupils at Amadugba Community Primary School in Imo State and 100 pupils at Umuezeama Ude-Alaike Ofeme Community Primary School in Abia State.</p>
       </div>
     </section>
 
@@ -63,11 +63,11 @@ export default function EducationProjectReport() {
         <div className="report-location-grid">
           <article className="report-location-card">
             <img src="/work/amandugba/amandugba-4.jpg" alt="Children and community members at Amadugba Community Primary School" loading="lazy"/>
-            <div><span className="eyebrow">IMO STATE</span><h3>Amadugba Community Primary School</h3><p><MapPin size={16}/> Isu Local Government Area, Imo State</p><strong>300 pupils supported</strong></div>
+            <div><span className="eyebrow">IMO STATE</span><h3>Amadugba Community Primary School</h3><p><MapPin size={16}/> Isu Local Government Area, Imo State</p><strong>95 pupils supported</strong></div>
           </article>
           <article className="report-location-card">
             <img src="/work/ofeme/ofeme-3.jpg" alt="Pupils receiving educational support at Ofeme Community Primary School" loading="lazy"/>
-            <div><span className="eyebrow">ABIA STATE</span><h3>Umuezeama Ude-Alaike Ofeme Community Primary School</h3><p><MapPin size={16}/> Umuahia North Local Government Area, Abia State</p><strong>200 pupils supported</strong></div>
+            <div><span className="eyebrow">ABIA STATE</span><h3>Umuezeama Ude-Alaike Ofeme Community Primary School</h3><p><MapPin size={16}/> Umuahia North Local Government Area, Abia State</p><strong>100 pupils supported</strong></div>
           </article>
         </div>
       </div>
