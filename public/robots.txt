@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faith-clinic-foundation-website.vercel.app/sitemap.xml
