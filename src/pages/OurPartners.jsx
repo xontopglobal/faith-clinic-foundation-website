@@ -53,7 +53,7 @@ export default function OurPartners() {
         <div className="section-head"><div><span className="eyebrow">OUR PROGRAMME TEAMS</span><h2>People and teams behind the work</h2></div></div>
         <div className="cards three">
           {teams.map(({icon:Icon,title,text},index)=><article className="card programme-team-card" key={title}>
-            <img src={["/team/team-board-member-1.jpg","/team/team-board-member-2.jpg","/team/team-board-member-3.jpg","/team/team-outreach-1.jpg","/team/team-outreach-2.jpg","/team/team-team-member-1.jpg"][index]} alt={title+" at Faith Clinic Foundation"} loading="lazy" />
+            {index < 4 && <img src={["/team/team-board-member-1.jpg","/team/team-board-member-2.jpg","/team/team-board-member-3.jpg","/team/team-team-member-1.jpg"][index]} alt={title+" at Faith Clinic Foundation"} loading="lazy" />}
             <div className="icon"><Icon size={25}/></div><h3>{title}</h3><p>{text}</p></article>)}
         </div>
       </div>
@@ -64,7 +64,6 @@ export default function OurPartners() {
         <div>
           <div className="leadership-photo-grid">
             <figure className="team-card"><img src="/team/team-board-member-4.jpg" alt="Faith Clinic Foundation board leadership" loading="lazy"/><figcaption><strong>Board of Trustees</strong><span>Governance, policy direction and oversight</span></figcaption></figure>
-            <figure className="team-card"><img src="/team/team-team-member-1.jpg" alt="Faith Clinic Foundation team representative" loading="lazy"/><figcaption><strong>Executive and Partnership Team</strong><span>Programme leadership and community coordination</span></figcaption></figure>
           </div>
           <h3>Board of Trustees</h3><p>The Board provides governance, policy direction, strategic guidance, and oversight. Its responsibilities include monitoring organisational growth and impact, supporting sustainability, and promoting ethical and transparent operations.</p>
           <h3>Executive Team</h3><p>The Executive Team provides strategic leadership and oversees day-to-day operations, programme planning, supervision, partnership relations, accountability, and community outreach coordination.</p>
