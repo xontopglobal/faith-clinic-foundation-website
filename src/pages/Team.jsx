@@ -2,10 +2,12 @@ import React from "react";
 import { Link } from "react-router-dom";
 import PageHero from "../components/PageHero";
 
+// Only include image files that exist in public/team. The former
+// team-board-member-3.jpg reference pointed to a missing file and rendered
+// a large broken-image card on the live Team page.
 const boardPhotos = [
   { src: "/team/team-board-member-1.jpg", caption: "Faith Clinic Foundation Board & Leadership" },
   { src: "/team/team-board-member-2.jpg", caption: "Faith Clinic Foundation Board & Leadership" },
-  { src: "/team/team-board-member-3.jpg", caption: "Faith Clinic Foundation Board & Leadership" },
   { src: "/team/team-board-member-4.jpg", caption: "Faith Clinic Foundation Board & Leadership" },
 ];
 
