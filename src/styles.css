@@ -796,3 +796,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
  .hero-home .hero-photo-grid{height:clamp(280px,78vw,350px);gap:7px;padding:10px 4%}
  .hero-home .hero-photo-grid img{border-radius:8px}
 }
+
+
+/* Compact the homepage closing CTA on mobile and remove excess vertical whitespace. */
+.cta-home{padding:54px 0 38px}
+.cta-home .cta-inner{gap:24px}
+@media(max-width:600px){
+  .cta-home{padding:38px 0 30px}
+  .cta-home .cta-inner{gap:20px}
+  .cta-home .hero-actions{margin:0;gap:10px}
+  .cta-home .hero-actions .btn{min-height:54px}
+}
