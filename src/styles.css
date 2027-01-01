@@ -551,3 +551,16 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
 .becheve-home-copy p{color:#596579;line-height:1.8;margin:0 0 20px}
 .becheve-project-page .impact-article-copy .report-list{margin:0 0 24px}
 @media(max-width:600px){.becheve-home-card{padding:24px 20px;border-radius:13px}.becheve-home-copy h2{font-size:clamp(26px,7vw,35px)}}
+
+
+/* Homepage campaign: Support to End Poverty */
+.end-poverty-home-section{background:#f4f7fb;border-top:1px solid #e5ebf3;border-bottom:1px solid #e5ebf3}
+.end-poverty-home-card{max-width:1120px}
+.end-poverty-home-copy{max-width:900px;margin:0 auto}
+.end-poverty-home-copy h2{font-size:clamp(30px,4vw,44px);line-height:1.2;color:var(--blue);margin:12px 0 20px}
+.end-poverty-home-copy h3{font:800 19px Manrope,Arial,sans-serif;color:var(--blue);margin:25px 0 10px}
+.end-poverty-home-copy p{font-size:15px;line-height:1.85;color:#53627a;margin:0 0 15px}
+.end-poverty-actions-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;margin:0 0 22px;padding-left:22px;color:#34445d}
+.end-poverty-actions-list li{padding-left:4px;line-height:1.6}
+.end-poverty-home-copy .end-poverty-closing{font:700 17px/1.75 Manrope,Arial,sans-serif;color:#12356b;margin:22px 0}
+@media(max-width:600px){.end-poverty-home-copy h2{font-size:clamp(28px,7.5vw,36px)}.end-poverty-home-copy p{font-size:14px}.end-poverty-actions-list{grid-template-columns:1fr;gap:8px}}
