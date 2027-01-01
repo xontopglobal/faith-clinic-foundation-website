@@ -141,6 +141,17 @@ export default function Home() {
       </div>
     </section>
 
+    <section className="section education-report-home-section">
+      <div className="container education-report-home-card">
+        <div>
+          <span className="eyebrow">OUR ACCOUNTABILITY · 2024–2025</span>
+          <h2>Faith Clinic Foundation — 2024–2025 Educational Empowerment Project Report</h2>
+          <p>Read the brief analysis of our school outreach at Amadugba Community Primary School in Imo State and Ofeme Community Primary School in Abia State. The project reached 195 pupils with school bags, exercise books, writing materials and toiletry items.</p>
+        </div>
+        <Link className="btn btn-primary" to="/education-project-report">View the project report <ArrowRight size={17}/></Link>
+      </div>
+    </section>
+
     <section className="section focus-section">
       <div className="container">
         <div className="section-head"><div><span className="eyebrow">OUR CORE AREAS</span><h2>Four pillars. One community mission.</h2></div><p>We focus on practical, people-centred action that can make a lasting difference.</p></div>
