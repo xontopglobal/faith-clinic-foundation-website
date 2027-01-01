@@ -50,7 +50,7 @@ function setMeta(attribute, key, content) {
 function PageSEO() {
   const { pathname } = useLocation();
   useEffect(() => {
-    const path = pathname === "/" ? "/" : pathname.replace(/\\/+$/, "");
+    const path = pathname === "/" ? "/" : (pathname.endsWith("/") ? pathname.slice(0, -1) : pathname);
     const [title, description] = SEO[path] || [ "Faith Clinic Foundation | Restoring Hope, Building Futures", DEFAULT_DESCRIPTION ];
     const canonical = `${SITE}${path === "/" ? "/" : `${path}/`}`;
     document.title = title;
