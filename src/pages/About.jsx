@@ -30,7 +30,31 @@ export default function About() {
       </div>
     </section>
 
-    <section className="section soft">
+
+    <section className="section rural-education-feature">
+      <div className="container rural-education-grid">
+        <div className="rural-education-copy">
+          <span className="eyebrow">EDUCATION THAT REACHES EVERY CHILD</span>
+          <h2>Empowering a Child Beyond a School Bag</h2>
+          <p className="lead">A school bag can carry books, but it can also carry confidence, dignity, and the promise of a brighter future.</p>
+          <p>Faith Clinic Foundation provides logistics support to ensure educational materials reach children directly, including those living in remote and underserved communities. Our volunteers travel long distances to distribute materials and organise educational empowerment programmes in schools and communities that are often forgotten.</p>
+          <h3>Taking support where it is needed most</h3>
+          <ul className="rural-education-list">
+            <li>Reach hard-to-access villages and underserved communities.</li>
+            <li>Deliver educational materials safely and directly to children.</li>
+            <li>Organise school outreach and educational empowerment events.</li>
+            <li>Engage teachers and parents in children’s learning.</li>
+            <li>Identify children who need urgent educational support.</li>
+          </ul>
+          <h3>Building long-term hope for rural children</h3>
+          <p>Educational empowerment must be a sustained mission, not a one-time event. We continue to advocate for scholarships for less privileged children, community partnerships, teacher support, volunteer programmes, sustainable educational development, and donations for school materials and feeding support.</p>
+          <p>We invite donors, sponsors, volunteers, corporate organisations, community leaders, and international partners to join this work. More children still need school bags, books, uniforms, food support, and access to quality education.</p>
+          <p className="rural-education-closing">When a child receives a backpack, writing materials, and encouragement, we help rebuild a future. One child empowered today can transform an entire community tomorrow.</p>
+          <Link className="btn btn-primary" to="/get-involved">Support children’s education <ArrowRight size={17}/></Link>
+        </div>
+      </div>
+    </section>
+\n    <section className="section soft">
       <div className="container">
         <div className="section-head"><div><span className="eyebrow">OUR FOCUS</span><h2>People, opportunity and community.</h2></div></div>
         <div className="cards four">
