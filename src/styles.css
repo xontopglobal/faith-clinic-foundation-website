@@ -607,3 +607,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
 .btn-report-light:hover{background:#fff;border-color:#fff;color:#092b61}
 @media(max-width:760px){.education-report-home-details{grid-template-columns:1fr;gap:20px}.education-report-home-next{align-items:flex-start;flex-direction:column}.education-report-home-next .btn{width:100%;justify-content:center}}
 @media(max-width:560px){.education-report-home-stats{gap:8px;margin:23px 0}.education-report-home-stats>div{padding:17px 8px}.education-report-home-stats span{font-size:11px}.education-report-home-schools{grid-template-columns:1fr}.education-report-home-schools article{padding:20px}.education-report-home-details{padding:20px 18px}.education-report-home-intro{text-align:left}}
+
+
+/* Education report stat cards: distinct colours for the three impact figures. */
+.education-report-home-stats>div:first-child strong{color:#ff3434}
+.education-report-home-stats>div:nth-child(2){background:#087b36;border-color:rgba(180,255,194,.55)}
+.education-report-home-stats>div:nth-child(3){background:#64258c;border-color:rgba(239,190,255,.55)}
