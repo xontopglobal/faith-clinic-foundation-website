@@ -631,3 +631,16 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
  .leadership-photo-grid{grid-template-columns:1fr}
  .leadership-photo-grid .team-card img{height:260px}
 }
+\n
+/* About page: rural education impact story */
+.rural-education-feature{background:linear-gradient(135deg,#f4f7fb,#fff)}
+.rural-education-grid{max-width:1040px}
+.rural-education-copy{max-width:900px;margin:0 auto}
+.rural-education-copy h2{font-size:clamp(30px,4vw,46px);margin:12px 0 18px}
+.rural-education-copy h3{font-size:20px;margin:26px 0 10px}
+.rural-education-copy p{line-height:1.85;color:#53627a;margin:0 0 17px}
+.rural-education-copy .lead{color:#30435f;font-size:19px}
+.rural-education-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;padding-left:22px;color:#34445d;line-height:1.7}
+.rural-education-list li{padding-left:4px}
+.rural-education-copy .rural-education-closing{font:700 17px/1.8 Manrope,Arial,sans-serif;color:#12356b;margin:24px 0}
+@media(max-width:600px){.rural-education-list{grid-template-columns:1fr;gap:7px}.rural-education-copy .lead{font-size:17px}}
