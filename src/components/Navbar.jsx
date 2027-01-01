@@ -13,7 +13,7 @@ export default function Navbar() {
   const links = [
     ["/", "Home"], ["/about", "About"], ["/programs", "Programmes"],
     ["/our-work", "Our Work"], ["/education-project-report", "Project Report"], ["/gallery", "Gallery"],
-    ["/get-involved", "Get Involved"], ["/contact", "Contact"]
+    ["/our-partners", "Our Partners"], ["/get-involved", "Get Involved"], ["/contact", "Contact"]
   ];
   return (
     <>
