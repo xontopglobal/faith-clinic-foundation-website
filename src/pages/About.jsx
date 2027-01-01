@@ -50,7 +50,7 @@ export default function About() {
           <p>Educational empowerment must be a sustained mission, not a one-time event. We continue to advocate for scholarships for less privileged children, community partnerships, teacher support, volunteer programmes, sustainable educational development, and donations for school materials and feeding support.</p>
           <p>We invite donors, sponsors, volunteers, corporate organisations, community leaders, and international partners to join this work. More children still need school bags, books, uniforms, food support, and access to quality education.</p>
           <p className="rural-education-closing">When a child receives a backpack, writing materials, and encouragement, we help rebuild a future. One child empowered today can transform an entire community tomorrow.</p>
-          <Link className="btn btn-primary" to="/get-involved">Support children’s education <ArrowRight size={17}/></Link>
+          <a className="btn btn-primary" href="https://pay.squadco.com/WGTYM8" target="_blank" rel="noopener noreferrer">Support children’s education <ArrowRight size={17}/></a>
         </div>
       </div>
     </section>
