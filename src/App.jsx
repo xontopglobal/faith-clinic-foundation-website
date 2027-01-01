@@ -12,6 +12,7 @@ import Contact from "./pages/Contact";
 import Team from "./pages/Team";
 import OurPartners from "./pages/OurPartners";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsOfUse from "./pages/TermsOfUse";
 import DataDeletion from "./pages/DataDeletion";
 import WhatWeDo from "./pages/WhatWeDo";
 import OurWork from "./pages/OurWork";
@@ -30,6 +31,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-of-use" element={<TermsOfUse />} />
           <Route path="/data-deletion" element={<DataDeletion />} />
           <Route path="/about" element={<About />} />
           <Route path="/our-story" element={<Story />} />
