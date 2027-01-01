@@ -758,3 +758,41 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
     font-size:12px;
   }
 }
+
+
+/* Final hero collage sizing: keep all four photographs visible on desktop and mobile. */
+.hero-home .hero-photo-grid{
+  display:grid;
+  grid-template-columns:1.08fr .92fr;
+  grid-template-rows:repeat(3,minmax(0,1fr));
+  gap:10px;
+  height:clamp(500px,46vw,680px);
+  min-height:0;
+  padding:clamp(14px,2vw,24px);
+  background:#092b61;
+}
+.hero-home .hero-photo-grid img{
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:0;
+  max-height:none;
+  object-fit:cover;
+  object-position:center;
+  border-radius:12px;
+}
+.hero-home .hero-photo-grid img:first-child{grid-row:span 3}
+@media(max-width:850px){
+ .hero-home .hero-photo-grid{
+   grid-template-columns:1fr 1fr;
+   grid-template-rows:repeat(2,minmax(0,1fr));
+   height:clamp(300px,66vw,430px);
+   padding:12px 5%;
+   gap:9px;
+ }
+ .hero-home .hero-photo-grid img:first-child{grid-row:auto}
+}
+@media(max-width:460px){
+ .hero-home .hero-photo-grid{height:clamp(280px,78vw,350px);gap:7px;padding:10px 4%}
+ .hero-home .hero-photo-grid img{border-radius:8px}
+}
