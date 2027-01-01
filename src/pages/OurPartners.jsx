@@ -28,15 +28,17 @@ export default function OurPartners() {
     <section className="section soft">
       <div className="container">
         <div className="section-head"><div><span className="eyebrow">OUR BRANCHES</span><h2>Community work across Abia and Imo States</h2></div><p>Our state branches coordinate local programmes and community engagement.</p></div>
-        <div className="cards two">
-          <article className="card">
+        <div className="cards two branch-cards">
+          <article className="card branch-card">
+            <img className="branch-photo" src="/team/team-outreach-2.jpg" alt="Faith Clinic Foundation volunteers serving in Imo State" loading="lazy" />
             <div className="icon"><MapPin size={25}/></div><span className="eyebrow">IMO STATE BRANCH</span><h3>Supporting rural communities</h3>
             <p>The Imo State branch focuses on humanitarian support, feeding programmes, educational outreach, and assistance for rural families.</p>
             <h4>Focus areas</h4><ul><li>Feeding and welfare outreach</li><li>Educational support initiatives</li><li>Rural community development</li><li>Support for vulnerable children and families</li><li>Volunteer and community engagement</li></ul>
             <p><strong>Communities reached:</strong> Isu Local Government Area, Amadugba Community, and rural communities across Imo State.</p>
             <p><strong>Notable activity:</strong> Educational empowerment at Community Primary School, Amadugba, alongside community feeding and humanitarian support.</p>
           </article>
-          <article className="card">
+          <article className="card branch-card">
+            <img className="branch-photo" src="/team/team-outreach-1.jpg" alt="Faith Clinic Foundation team members in Abia State" loading="lazy" />
             <div className="icon"><MapPin size={25}/></div><span className="eyebrow">ABIA STATE BRANCH</span><h3>Strengthening local support</h3>
             <p>The Abia State branch coordinates educational empowerment, feeding outreach, healthcare support, and community development.</p>
             <h4>Focus areas</h4><ul><li>Educational empowerment and scholarship support</li><li>School outreach and learning materials</li><li>Feeding and humanitarian assistance</li><li>Volunteer mobilisation and youth engagement</li><li>Community health and welfare support</li></ul>
@@ -50,7 +52,9 @@ export default function OurPartners() {
       <div className="container">
         <div className="section-head"><div><span className="eyebrow">OUR PROGRAMME TEAMS</span><h2>People and teams behind the work</h2></div></div>
         <div className="cards three">
-          {teams.map(({icon:Icon,title,text})=><article className="card" key={title}><div className="icon"><Icon size={25}/></div><h3>{title}</h3><p>{text}</p></article>)}
+          {teams.map(({icon:Icon,title,text},index)=><article className="card programme-team-card" key={title}>
+            <img src={["/team/team-board-member-1.jpg","/team/team-board-member-2.jpg","/team/team-board-member-3.jpg","/team/team-outreach-1.jpg","/team/team-outreach-2.jpg","/team/team-team-member-1.jpg"][index]} alt={title+" at Faith Clinic Foundation"} loading="lazy" />
+            <div className="icon"><Icon size={25}/></div><h3>{title}</h3><p>{text}</p></article>)}
         </div>
       </div>
     </section>
@@ -58,6 +62,10 @@ export default function OurPartners() {
       <div className="container split">
         <div><span className="eyebrow">GOVERNANCE & LEADERSHIP</span><h2>Clear responsibilities. Shared accountability.</h2></div>
         <div>
+          <div className="leadership-photo-grid">
+            <figure className="team-card"><img src="/team/team-board-member-4.jpg" alt="Faith Clinic Foundation board leadership" loading="lazy"/><figcaption><strong>Board of Trustees</strong><span>Governance, policy direction and oversight</span></figcaption></figure>
+            <figure className="team-card"><img src="/team/team-team-member-1.jpg" alt="Faith Clinic Foundation team representative" loading="lazy"/><figcaption><strong>Executive and Partnership Team</strong><span>Programme leadership and community coordination</span></figcaption></figure>
+          </div>
           <h3>Board of Trustees</h3><p>The Board provides governance, policy direction, strategic guidance, and oversight. Its responsibilities include monitoring organisational growth and impact, supporting sustainability, and promoting ethical and transparent operations.</p>
           <h3>Executive Team</h3><p>The Executive Team provides strategic leadership and oversees day-to-day operations, programme planning, supervision, partnership relations, accountability, and community outreach coordination.</p>
           <p>The Abia and Imo State branches work together under the leadership of the Foundation’s founder, Sunday Israel, in collaboration with volunteers, community leaders, schools, teachers, donors, and development partners.</p>
