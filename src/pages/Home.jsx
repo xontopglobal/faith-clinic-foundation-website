@@ -141,17 +141,6 @@ export default function Home() {
       </div>
     </section>
 
-    <section className="section education-report-home-section">
-      <div className="container education-report-home-card">
-        <div>
-          <span className="eyebrow">OUR ACCOUNTABILITY · 2024–2025</span>
-          <h2>Faith Clinic Foundation — 2024–2025 Educational Empowerment Project Report</h2>
-          <p>Read the brief analysis of our school outreach at Amadugba Community Primary School in Imo State and Ofeme Community Primary School in Abia State. The project reached 195 pupils with school bags, exercise books, writing materials and toiletry items.</p>
-        </div>
-        <Link className="btn btn-primary" to="/education-project-report">View the project report <ArrowRight size={17}/></Link>
-      </div>
-    </section>
-
     <section className="section focus-section">
       <div className="container">
         <div className="section-head"><div><span className="eyebrow">OUR CORE AREAS</span><h2>Four pillars. One community mission.</h2></div><p>We focus on practical, people-centred action that can make a lasting difference.</p></div>
@@ -187,5 +176,32 @@ export default function Home() {
     <FaithPartnersCircle />
 
     <section className="cta cta-home"><div className="container cta-inner"><div><span className="eyebrow light">BE PART OF THE CHANGE</span><h2>Help a child learn. Help a community thrive.</h2><p>Your donation, time or partnership can help turn hope into practical action.</p></div><div className="hero-actions"><Link className="btn btn-primary" to="/donate">Donate today <ArrowRight size={17}/></Link><Link className="btn btn-outline-light" to="/get-involved">Volunteer or partner</Link></div></div></section>
+
+    <section className="section education-report-home-section" aria-labelledby="education-report-home-title">
+      <div className="container education-report-home-wrap">
+        <div className="education-report-home-intro">
+          <span className="eyebrow light">OUR IMPACT · ACCOUNTABILITY · 2024–2025</span>
+          <h2 id="education-report-home-title">Education Empowerment Project Report</h2>
+          <p>Transforming rural communities through education. Faith Clinic Foundation supported pupils in two public primary schools in Imo and Abia States through educational materials, student encouragement and mentorship, and community engagement.</p>
+        </div>
+        <div className="education-report-home-stats" aria-label="Project reach">
+          <div><strong>500</strong><span>Pupils empowered</span></div>
+          <div><strong>2</strong><span>Public primary schools</span></div>
+          <div><strong>2</strong><span>Rural communities</span></div>
+        </div>
+        <div className="education-report-home-schools">
+          <article><span>IMO STATE</span><h3>Amadugba Community Primary School</h3><p><strong>300 pupils</strong> supported in Isu Local Government Area.</p></article>
+          <article><span>ABIA STATE</span><h3>Umuezeama Ude-Alaike Ofeme Community Primary School</h3><p><strong>200 pupils</strong> supported in Umuahia North Local Government Area.</p></article>
+        </div>
+        <div className="education-report-home-details">
+          <div><h3>Project activities</h3><ul><li>Distribution of exercise books, pens, pencils, school supplies and learning support materials.</li><li>Student motivation, educational encouragement and mentorship interactions.</li><li>Engagement with parents, teachers and community leaders to strengthen local support for education.</li></ul></div>
+          <div><h3>Impact and continuing needs</h3><p>The report records increased enthusiasm toward learning, improved classroom participation, better access to learning materials, reduced financial pressure on families and stronger community trust.</p><p>Continuing needs include classroom infrastructure, teaching resources, poverty-related attendance barriers and sustained education funding.</p></div>
+        </div>
+        <div className="education-report-home-next">
+          <div><h3>Priorities for the next phase</h3><p>Expand outreach to rural schools, strengthen scholarships and digital learning, support school infrastructure and teachers, and continue annual education programmes.</p></div>
+          <Link className="btn btn-report-light" to="/education-project-report">Read the full project report <ArrowRight size={17}/></Link>
+        </div>
+      </div>
+    </section>
   </>;
 }
