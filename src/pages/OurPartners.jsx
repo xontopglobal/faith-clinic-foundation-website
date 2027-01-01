@@ -53,7 +53,7 @@ export default function OurPartners() {
         <div className="section-head"><div><span className="eyebrow">OUR PROGRAMME TEAMS</span><h2>People and teams behind the work</h2></div></div>
         <div className="cards three">
           {teams.map(({icon:Icon,title,text},index)=><article className="card programme-team-card" key={title}>
-            {index < 3 && <img src={["/team/team-board-member-1.jpg","/team/team-board-member-2.jpg","/team/team-board-member-3.jpg"][index]} alt={title+" at Faith Clinic Foundation"} loading="lazy" />}
+            {index < 2 && <img src={["/team/team-board-member-1.jpg","/team/team-board-member-2.jpg"][index]} alt={title+" at Faith Clinic Foundation"} loading="lazy" />}
             <div className="icon"><Icon size={25}/></div><h3>{title}</h3><p>{text}</p></article>)}
         </div>
       </div>
