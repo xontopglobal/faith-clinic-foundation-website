@@ -9,8 +9,8 @@ export default function ImpactStory() {
     <section className="page-hero impact-page-hero">
       <div className="container narrow">
         <span className="eyebrow light">FAITH CLINIC FOUNDATION · OUR IMPACT</span>
-        <h1>United Evangelical Nursing and Primary School</h1>
-        <p className="impact-story-subtitle">Educational Outreach, Teacher Support and the Need for Lasting Change</p>
+        <h1>Impact and Urgent Call for Support at United Evangelical Nursing and Primary School</h1>
+        <p className="impact-story-subtitle">Supporting pupils, strengthening teachers and building a better future through education.</p>
       </div>
     </section>
     <section className="section">
