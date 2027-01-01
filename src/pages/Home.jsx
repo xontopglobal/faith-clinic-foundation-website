@@ -117,6 +117,30 @@ export default function Home() {
       </div>
     </section>
 
+    <section className="section end-poverty-home-section">
+      <div className="container end-poverty-home-card">
+        <div className="end-poverty-home-copy">
+          <span className="eyebrow">COMPASSION · OPPORTUNITY · LASTING IMPACT</span>
+          <h2>Building a Future Where No Child Is Left Behind</h2>
+          <p>What may seem small to some people can completely transform the future of a child in need.</p>
+          <p>A backpack can help a child return to school. A scholarship can keep a young girl from early marriage. A feeding program can help a child concentrate in class. Community support can rescue a boy from life on the streets.</p>
+          <p>Small acts of compassion can create lifelong impact.</p>
+          <p>Faith Clinic Foundation continues to work toward a future where children in rural communities can access education, healthcare, feeding support, and empowerment opportunities regardless of their background. But this mission cannot be achieved alone.</p>
+          <p>The support of volunteers, donors, businesses, organizations, and compassionate individuals is needed now more than ever.</p>
+          <h3>Together, we can:</h3>
+          <ul className="end-poverty-actions-list">
+            <li>Keep children in school</li>
+            <li>Protect vulnerable girls from early marriage</li>
+            <li>Rescue boys from street life and exploitation</li>
+            <li>Support struggling families</li>
+            <li>Build stronger communities through education and empowerment</li>
+          </ul>
+          <p className="end-poverty-closing">Every child deserves the chance to dream, learn, and succeed. And together, we can help make that future possible.</p>
+          <Link className="btn btn-primary" to="/donate">Support to End Poverty <ArrowRight size={17}/></Link>
+        </div>
+      </div>
+    </section>
+
     <section className="section focus-section">
       <div className="container">
         <div className="section-head"><div><span className="eyebrow">OUR CORE AREAS</span><h2>Four pillars. One community mission.</h2></div><p>We focus on practical, people-centred action that can make a lasting difference.</p></div>
