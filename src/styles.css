@@ -644,3 +644,117 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
 .rural-education-list li{padding-left:4px}
 .rural-education-copy .rural-education-closing{font:700 17px/1.8 Manrope,Arial,sans-serif;color:#12356b;margin:24px 0}
 @media(max-width:600px){.rural-education-list{grid-template-columns:1fr;gap:7px}.rural-education-copy .lead{font-size:17px}}
+
+
+/* Mobile homepage hero: restore the real child photograph and prevent CTA overlap. */
+.hero.hero-home{
+  background:#092b61;
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  align-items:stretch;
+  gap:0;
+  min-height:0;
+  padding:0;
+}
+.hero-home .hero-photo{
+  display:block;
+  width:100%;
+  min-width:0;
+  min-height:100%;
+  overflow:hidden;
+}
+.hero-home .hero-photo img{
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:520px;
+  max-height:760px;
+  object-fit:cover;
+  object-position:center 28%;
+  border-radius:0;
+}
+.hero-home .hero-content{
+  max-width:760px;
+  padding:clamp(42px,6vw,78px) clamp(24px,5vw,72px);
+  margin:0 0 0 auto;
+}
+.hero-home .hero-side-note{
+  right:4%;
+  bottom:22px;
+  z-index:1;
+}
+@media(max-width:850px){
+  .hero.hero-home{
+    grid-template-columns:minmax(0,1fr);
+    gap:0;
+    padding:0;
+  }
+  .hero-home .hero-content{
+    width:100%;
+    max-width:720px;
+    margin:0 auto;
+    padding:34px 5% 22px;
+  }
+  .hero-home .hero-photo{
+    width:100%;
+    min-height:0;
+    max-width:none;
+  }
+  .hero-home .hero-photo img{
+    width:100%;
+    height:clamp(250px,68vw,420px);
+    min-height:0;
+    max-height:none;
+    object-fit:cover;
+    object-position:center 30%;
+  }
+  .hero-home .hero-side-note{
+    position:static;
+    width:100%;
+    margin:0;
+    padding:18px 5% 26px;
+    text-align:left;
+    background:#092b61;
+  }
+}
+@media(max-width:600px){
+  .hero-home h1{
+    font-size:clamp(34px,9vw,43px);
+    line-height:1.12;
+    letter-spacing:-.035em;
+    margin:12px 0 16px;
+  }
+  .hero-home h1 em{display:block}
+  .hero-home .hero-content>p:not(.hero-subtitle){
+    font-size:15px;
+    line-height:1.65;
+    max-width:100%;
+  }
+  .hero-home .hero-actions{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:12px;
+    margin-top:20px;
+  }
+  .hero-home .hero-actions .btn{
+    width:100%;
+    max-width:340px;
+    min-height:54px;
+  }
+  .hero-home .hero-photo img{
+    height:clamp(250px,72vw,340px);
+    object-position:center 27%;
+  }
+  .hero-home .hero-side-note{
+    padding-top:16px;
+    padding-bottom:24px;
+  }
+  .hero-home .hero-side-note strong{
+    font-size:16px;
+    line-height:1.35;
+  }
+  .hero-home .hero-side-note span{
+    font-size:12px;
+  }
+}
