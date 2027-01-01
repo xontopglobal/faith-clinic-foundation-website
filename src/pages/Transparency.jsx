@@ -2,7 +2,7 @@ import React from "react";
 import { ShieldCheck, FileText, Landmark, SearchCheck, HeartHandshake, Leaf } from "lucide-react";
 import PageHero from "../components/PageHero";
 
-const DONATION_URL = "https://pay.squadco.com/LGGMCM";
+const DONATION_URL = "https://pay.squadco.com/WGTYM8";
 
 const commitments = [
   [FileText, "Open Reporting", "We aim to publish approved programme summaries, project updates and financial information as records are prepared and cleared for public release."],
