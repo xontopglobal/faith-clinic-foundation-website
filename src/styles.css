@@ -564,3 +564,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #d5a900;outline-offset:3p
 .end-poverty-actions-list li{padding-left:4px;line-height:1.6}
 .end-poverty-home-copy .end-poverty-closing{font:700 17px/1.75 Manrope,Arial,sans-serif;color:#12356b;margin:22px 0}
 @media(max-width:600px){.end-poverty-home-copy h2{font-size:clamp(28px,7.5vw,36px)}.end-poverty-home-copy p{font-size:14px}.end-poverty-actions-list{grid-template-columns:1fr;gap:8px}}
+
+
+/* Homepage link to the 2024–2025 educational empowerment report */
+.education-report-home-section{background:#f5f7fb;border-top:1px solid #e5ebf3;border-bottom:1px solid #e5ebf3}
+.education-report-home-card{display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:42px;padding-bottom:42px}
+.education-report-home-card>div{max-width:760px}
+.education-report-home-card h2{font-size:clamp(25px,3vw,36px);line-height:1.25;color:var(--blue);margin:10px 0}
+.education-report-home-card p{color:#596579;line-height:1.8;margin:0}
+.education-report-home-card>.btn{flex:0 0 auto}
+@media(max-width:760px){.education-report-home-card{display:grid;gap:20px}.education-report-home-card>.btn{width:100%}}
