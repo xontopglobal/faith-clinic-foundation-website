@@ -43,6 +43,7 @@ export default function Home() {
         <img src="/gallery/educational-empowerment-1.jpg" alt="Children receiving education support" loading="eager"/>
         <img src="/gallery/education-empowerment-team.jpg" alt="Faith Clinic Foundation team during a school outreach" loading="eager"/>
         <img src="/gallery/educational-empowerment-2.jpg" alt="Pupils participating in an education empowerment programme" loading="eager"/>
+        <img src="/gallery/fcf-community-outreach-fourth.webp" alt="Faith Clinic Foundation community outreach supporting young children and families" loading="eager"/>
       </div>
       <div className="hero-side-note" aria-label="Our commitment">
         <strong>Together We Create Lasting Change</strong>
