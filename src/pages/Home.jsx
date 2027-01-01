@@ -39,6 +39,13 @@ export default function Home() {
           <Link className="btn btn-outline-light" to="/get-involved">Partner With Us <ArrowRight size={18}/></Link>
         </div>
       </div>
+      <div className="hero-photo">
+        <img
+          src="/backgrounds/home-child-bg-clean2.jpg"
+          alt="A child supported by Faith Clinic Foundation"
+          fetchPriority="high"
+        />
+      </div>
       <div className="hero-side-note" aria-label="Our commitment">
         <strong>Together We Create Lasting Change</strong>
         <span>Education · Healthcare · Empowerment</span>
