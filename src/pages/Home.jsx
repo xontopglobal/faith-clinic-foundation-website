@@ -194,7 +194,7 @@ export default function Home() {
           <article><span>ABIA STATE</span><h3>Umuezeama Ude-Alaike Ofeme Community Primary School</h3><p><strong>200 pupils</strong> supported in Umuahia North Local Government Area.</p></article>
         </div>
         <div className="education-report-home-details">
-          <div><h3>Project activities</h3><ul><li>Distribution of exercise books, pens, pencils, school supplies and learning support materials.</li><li>Student motivation, educational encouragement and mentorship interactions.</li><li>Engagement with parents, teachers and community leaders to strengthen local support for education.</li></ul></div>
+          <div><h3>Project activities</h3><ul><li>Distribution of school bags, exercise books, pens, pencils, school supplies and learning support materials.</li><li>Student motivation, educational encouragement and mentorship interactions.</li><li>Engagement with parents, teachers and community leaders to strengthen local support for education.</li></ul></div>
           <div><h3>Impact and continuing needs</h3><p>The report records increased enthusiasm toward learning, improved classroom participation, better access to learning materials, reduced financial pressure on families and stronger community trust.</p><p>Continuing needs include classroom infrastructure, teaching resources, poverty-related attendance barriers and sustained education funding.</p></div>
         </div>
         <div className="education-report-home-next">
