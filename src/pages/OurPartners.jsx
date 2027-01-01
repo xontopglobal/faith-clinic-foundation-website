@@ -62,9 +62,7 @@ export default function OurPartners() {
       <div className="container split">
         <div><span className="eyebrow">GOVERNANCE & LEADERSHIP</span><h2>Clear responsibilities. Shared accountability.</h2></div>
         <div>
-          <div className="leadership-photo-grid">
-            <figure className="team-card"><img src="/team/team-board-member-4.jpg" alt="Faith Clinic Foundation board leadership" loading="lazy"/><figcaption><strong>Board of Trustees</strong><span>Governance, policy direction and oversight</span></figcaption></figure>
-          </div>
+
           <h3>Board of Trustees</h3><p>The Board provides governance, policy direction, strategic guidance, and oversight. Its responsibilities include monitoring organisational growth and impact, supporting sustainability, and promoting ethical and transparent operations.</p>
           <h3>Executive Team</h3><p>The Executive Team provides strategic leadership and oversees day-to-day operations, programme planning, supervision, partnership relations, accountability, and community outreach coordination.</p>
           <p>The Abia and Imo State branches work together under the leadership of the Foundation’s founder, Sunday Israel, in collaboration with volunteers, community leaders, schools, teachers, donors, and development partners.</p>
