@@ -15,9 +15,9 @@ export default function Navbar() {
       <div className="container nav-inner">
         <Link to="/" className="brand" onClick={close}>
           <img className="brand-logo" src="/gallery/fcf-logo.jpg" alt="Faith Clinic Foundation logo" />
-          <span><b>Faith Clinic</b><small>Foundation International</small></span>
+          <span><b>Faith Clinic</b><small>Foundation</small></span>
         </Link>
-        <button className="menu-btn" onClick={() => setOpen(!open)} aria-label="Menu">
+        <button className="menu-btn" onClick={() => setOpen(!open)} aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open}>
           {open ? <X/> : <Menu/>}
         </button>
         <nav className={open ? "nav-links open" : "nav-links"}>
@@ -25,7 +25,7 @@ export default function Navbar() {
             <NavLink key={to} to={to} end={to === "/"} onClick={close}
               className={({isActive}) => isActive ? "active" : ""}>{label}</NavLink>
           ))}
-          <a className="nav-donate" href="https://pay.squadco.com/WGTYM8" target="_blank" rel="noreferrer" onClick={close}>Donate</a>
+          <Link className="nav-donate" to="/donate" onClick={close}>Donate</Link>
         </nav>
       </div>
     </header>
